@@ -1,0 +1,821 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/runner/Library/Developer/Xcode/DerivedData/GoNativeCore-cisfyymyjbiskpghmgwreuybzrgk/Build/Intermediates.noindex/ArchiveIntermediates/GoNativeCore/InstallationBuildProductsLocation/Library/Frameworks/GoNativeCore.framework/GoNativeCore'
+relocations:
+  - { offset: 0x5E4F1, size: 0x8, addend: 0x0, symName: _GoNativeCoreVersionString, symObjAddr: 0x0, symBinAddr: 0x277F0, symSize: 0x0 }
+  - { offset: 0x5E526, size: 0x8, addend: 0x0, symName: _GoNativeCoreVersionNumber, symObjAddr: 0x38, symBinAddr: 0x27828, symSize: 0x0 }
+  - { offset: 0x5E563, size: 0x8, addend: 0x0, symName: _GNGetModuleClasses, symObjAddr: 0x0, symBinAddr: 0x1B00, symSize: 0xD4 }
+  - { offset: 0x5E571, size: 0x8, addend: 0x0, symName: _GNRegisterModule, symObjAddr: 0x15C, symBinAddr: 0x1C5C, symSize: 0x6F }
+  - { offset: 0x5E593, size: 0x8, addend: 0x0, symName: _GNRegisterModule.onceToken, symObjAddr: 0xBF90, symBinAddr: 0x45828, symSize: 0x0 }
+  - { offset: 0x5E600, size: 0x8, addend: 0x0, symName: _GNModuleClasses, symObjAddr: 0xBF80, symBinAddr: 0x45818, symSize: 0x0 }
+  - { offset: 0x5E61B, size: 0x8, addend: 0x0, symName: _GNModuleClassesSyncQueue, symObjAddr: 0xBF88, symBinAddr: 0x45820, symSize: 0x0 }
+  - { offset: 0x5E667, size: 0x8, addend: 0x0, symName: _GNGetModuleClasses, symObjAddr: 0x0, symBinAddr: 0x1B00, symSize: 0xD4 }
+  - { offset: 0x5E6ED, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xD4, symBinAddr: 0x1BD4, symSize: 0x16 }
+  - { offset: 0x5E712, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xEA, symBinAddr: 0x1BEA, symSize: 0xF }
+  - { offset: 0x5E73D, size: 0x8, addend: 0x0, symName: ___GNGetModuleClasses_block_invoke, symObjAddr: 0xF9, symBinAddr: 0x1BF9, symSize: 0x39 }
+  - { offset: 0x5E790, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32r, symObjAddr: 0x132, symBinAddr: 0x1C32, symSize: 0x17 }
+  - { offset: 0x5E7B9, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32r, symObjAddr: 0x149, symBinAddr: 0x1C49, symSize: 0x13 }
+  - { offset: 0x5E826, size: 0x8, addend: 0x0, symName: ___GNRegisterModule_block_invoke, symObjAddr: 0x1CB, symBinAddr: 0x1CCB, symSize: 0x55 }
+  - { offset: 0x5E895, size: 0x8, addend: 0x0, symName: ___GNRegisterModule_block_invoke_2, symObjAddr: 0x220, symBinAddr: 0x1D20, symSize: 0x20 }
+  - { offset: 0x5E8DC, size: 0x8, addend: 0x0, symName: '-[GNBridge init]', symObjAddr: 0x240, symBinAddr: 0x1D40, symSize: 0x4C }
+  - { offset: 0x5E927, size: 0x8, addend: 0x0, symName: '-[GNBridge setUp]', symObjAddr: 0x28C, symBinAddr: 0x1D8C, symSize: 0x3A }
+  - { offset: 0x5E988, size: 0x8, addend: 0x0, symName: '-[GNBridge initializeModules:]', symObjAddr: 0x2C6, symBinAddr: 0x1DC6, symSize: 0x1DF }
+  - { offset: 0x5EAD0, size: 0x8, addend: 0x0, symName: '-[GNBridge runner:shouldLoadRequestWithURL:withData:]', symObjAddr: 0x4A5, symBinAddr: 0x1FA5, symSize: 0x1B8 }
+  - { offset: 0x5EC35, size: 0x8, addend: 0x0, symName: '-[GNBridge application:didFinishLaunchingWithOptions:]', symObjAddr: 0x65D, symBinAddr: 0x215D, symSize: 0x185 }
+  - { offset: 0x5ED5B, size: 0x8, addend: 0x0, symName: '-[GNBridge application:openURL:options:]', symObjAddr: 0x7E2, symBinAddr: 0x22E2, symSize: 0x1B6 }
+  - { offset: 0x5EEC0, size: 0x8, addend: 0x0, symName: '-[GNBridge loadUserScriptsForContentController:]', symObjAddr: 0x998, symBinAddr: 0x2498, symSize: 0x493 }
+  - { offset: 0x5F253, size: 0x8, addend: 0x0, symName: '-[GNBridge application:didReceiveRemoteNotification:]', symObjAddr: 0xE2B, symBinAddr: 0x292B, symSize: 0x185 }
+  - { offset: 0x5F379, size: 0x8, addend: 0x0, symName: '-[GNBridge application:didRegisterForRemoteNotificationsWithDeviceToken:]', symObjAddr: 0xFB0, symBinAddr: 0x2AB0, symSize: 0x185 }
+  - { offset: 0x5F49F, size: 0x8, addend: 0x0, symName: '-[GNBridge application:continueUserActivity:]', symObjAddr: 0x1135, symBinAddr: 0x2C35, symSize: 0x194 }
+  - { offset: 0x5F5C9, size: 0x8, addend: 0x0, symName: '-[GNBridge switchToWebView:withRunner:]', symObjAddr: 0x12C9, symBinAddr: 0x2DC9, symSize: 0x185 }
+  - { offset: 0x5F6EF, size: 0x8, addend: 0x0, symName: '-[GNBridge runner:willTransitionToSize:withTransitionCoordinator:]', symObjAddr: 0x144E, symBinAddr: 0x2F4E, symSize: 0x1A5 }
+  - { offset: 0x5F825, size: 0x8, addend: 0x0, symName: '-[GNBridge webView:didFinishNavigation:withRunner:]', symObjAddr: 0x15F3, symBinAddr: 0x30F3, symSize: 0x221 }
+  - { offset: 0x5FA03, size: 0x8, addend: 0x0, symName: '-[GNBridge webView:handleURL:]', symObjAddr: 0x1814, symBinAddr: 0x3314, symSize: 0x185 }
+  - { offset: 0x5FB29, size: 0x8, addend: 0x0, symName: '-[GNBridge webView:shouldDownloadUrl:]', symObjAddr: 0x1999, symBinAddr: 0x3499, symSize: 0x197 }
+  - { offset: 0x5FC53, size: 0x8, addend: 0x0, symName: '-[GNBridge getInitialUrlQueryItems]', symObjAddr: 0x1B30, symBinAddr: 0x3630, symSize: 0x1B2 }
+  - { offset: 0x5FD59, size: 0x8, addend: 0x0, symName: '-[GNBridge getControllerForKey:runner:]', symObjAddr: 0x1CE2, symBinAddr: 0x37E2, symSize: 0x1A3 }
+  - { offset: 0x5FEA2, size: 0x8, addend: 0x0, symName: '-[GNBridge applicationWillTerminate:]', symObjAddr: 0x1E85, symBinAddr: 0x3985, symSize: 0x167 }
+  - { offset: 0x5FF8D, size: 0x8, addend: 0x0, symName: '-[GNBridge applicationDidEnterBackground:]', symObjAddr: 0x1FEC, symBinAddr: 0x3AEC, symSize: 0x167 }
+  - { offset: 0x60078, size: 0x8, addend: 0x0, symName: '-[GNBridge applicationWillResignActive:]', symObjAddr: 0x2153, symBinAddr: 0x3C53, symSize: 0x167 }
+  - { offset: 0x60163, size: 0x8, addend: 0x0, symName: '-[GNBridge applicationWillEnterForeground:]', symObjAddr: 0x22BA, symBinAddr: 0x3DBA, symSize: 0x167 }
+  - { offset: 0x6024E, size: 0x8, addend: 0x0, symName: '-[GNBridge applicationDidBecomeActive:]', symObjAddr: 0x2421, symBinAddr: 0x3F21, symSize: 0x167 }
+  - { offset: 0x60339, size: 0x8, addend: 0x0, symName: '-[GNBridge runnerDidLoad:]', symObjAddr: 0x2588, symBinAddr: 0x4088, symSize: 0x167 }
+  - { offset: 0x60424, size: 0x8, addend: 0x0, symName: '-[GNBridge runnerWillAppear:]', symObjAddr: 0x26EF, symBinAddr: 0x41EF, symSize: 0x167 }
+  - { offset: 0x6050F, size: 0x8, addend: 0x0, symName: '-[GNBridge runnerWillDisappear:]', symObjAddr: 0x2856, symBinAddr: 0x4356, symSize: 0x167 }
+  - { offset: 0x605FA, size: 0x8, addend: 0x0, symName: '-[GNBridge hideWebViewWithRunner:]', symObjAddr: 0x29BD, symBinAddr: 0x44BD, symSize: 0x167 }
+  - { offset: 0x606E5, size: 0x8, addend: 0x0, symName: '-[GNBridge launchOptions]', symObjAddr: 0x2B24, symBinAddr: 0x4624, symSize: 0xA }
+  - { offset: 0x6071A, size: 0x8, addend: 0x0, symName: '-[GNBridge .cxx_destruct]', symObjAddr: 0x2B2E, symBinAddr: 0x462E, symSize: 0x28 }
+  - { offset: 0x60B79, size: 0x8, addend: 0x0, symName: '-[GNEventEmitter createJSForCallback:]', symObjAddr: 0x0, symBinAddr: 0x4656, symSize: 0x16B }
+  - { offset: 0x60BD8, size: 0x8, addend: 0x0, symName: '-[GNEventEmitter createJSForCallback:]', symObjAddr: 0x0, symBinAddr: 0x4656, symSize: 0x16B }
+  - { offset: 0x60CBC, size: 0x8, addend: 0x0, symName: '-[GNEventEmitter createJSForCallback:params:]', symObjAddr: 0x16B, symBinAddr: 0x47C1, symSize: 0x16C }
+  - { offset: 0x60E1D, size: 0x8, addend: 0x0, symName: '-[GNEventEmitter bridge]', symObjAddr: 0x2D7, symBinAddr: 0x492D, symSize: 0x16 }
+  - { offset: 0x60E54, size: 0x8, addend: 0x0, symName: '-[GNEventEmitter setBridge:]', symObjAddr: 0x2ED, symBinAddr: 0x4943, symSize: 0x11 }
+  - { offset: 0x60E95, size: 0x8, addend: 0x0, symName: '-[GNEventEmitter .cxx_destruct]', symObjAddr: 0x2FE, symBinAddr: 0x4954, symSize: 0xE }
+  - { offset: 0x60F65, size: 0x8, addend: 0x0, symName: '+[GNJSBridgeHandler shared]', symObjAddr: 0x0, symBinAddr: 0x4962, symSize: 0x84 }
+  - { offset: 0x60F78, size: 0x8, addend: 0x0, symName: '+[GNJSBridgeHandler shared]', symObjAddr: 0x0, symBinAddr: 0x4962, symSize: 0x84 }
+  - { offset: 0x60FA2, size: 0x8, addend: 0x0, symName: _shared.sharedJsBridgeHandler, symObjAddr: 0x106D8, symBinAddr: 0x45830, symSize: 0x0 }
+  - { offset: 0x6107E, size: 0x8, addend: 0x0, symName: '-[GNJSBridgeHandler showUnlicensedAlertUsingWvc:]', symObjAddr: 0x84, symBinAddr: 0x49E6, symSize: 0x14A }
+  - { offset: 0x611D9, size: 0x8, addend: 0x0, symName: '-[GNJSBridgeHandler getJsonFromString:]', symObjAddr: 0x1CE, symBinAddr: 0x4B30, symSize: 0xA2 }
+  - { offset: 0x61281, size: 0x8, addend: 0x0, symName: '-[GNJSBridgeHandler handleUrl:query:wvc:]', symObjAddr: 0x270, symBinAddr: 0x4BD2, symSize: 0x349F }
+  - { offset: 0x637A6, size: 0x8, addend: 0x0, symName: '___41-[GNJSBridgeHandler handleUrl:query:wvc:]_block_invoke', symObjAddr: 0x370F, symBinAddr: 0x8071, symSize: 0x170 }
+  - { offset: 0x638E7, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x387F, symBinAddr: 0x81E1, symSize: 0x25 }
+  - { offset: 0x63928, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x38A4, symBinAddr: 0x8206, symSize: 0x25 }
+  - { offset: 0x6395F, size: 0x8, addend: 0x0, symName: '___41-[GNJSBridgeHandler handleUrl:query:wvc:]_block_invoke.376', symObjAddr: 0x38C9, symBinAddr: 0x822B, symSize: 0x174 }
+  - { offset: 0x63A73, size: 0x8, addend: 0x0, symName: '___41-[GNJSBridgeHandler handleUrl:query:wvc:]_block_invoke.384', symObjAddr: 0x3A3D, symBinAddr: 0x839F, symSize: 0x80 }
+  - { offset: 0x63B2D, size: 0x8, addend: 0x0, symName: '___41-[GNJSBridgeHandler handleUrl:query:wvc:]_block_invoke.431', symObjAddr: 0x3ABD, symBinAddr: 0x841F, symSize: 0x6 }
+  - { offset: 0x63B56, size: 0x8, addend: 0x0, symName: '___41-[GNJSBridgeHandler handleUrl:query:wvc:]_block_invoke_2', symObjAddr: 0x3AC3, symBinAddr: 0x8425, symSize: 0x6 }
+  - { offset: 0x63B7F, size: 0x8, addend: 0x0, symName: '___41-[GNJSBridgeHandler handleUrl:query:wvc:]_block_invoke_3', symObjAddr: 0x3AC9, symBinAddr: 0x842B, symSize: 0x4E }
+  - { offset: 0x63BE0, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x3B17, symBinAddr: 0x8479, symSize: 0xF }
+  - { offset: 0x63C13, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x3B26, symBinAddr: 0x8488, symSize: 0xF }
+  - { offset: 0x65157, size: 0x8, addend: 0x0, symName: '+[GNUtilities parseQueryParamsWithUrl:]', symObjAddr: 0x0, symBinAddr: 0x8497, symSize: 0x2F5 }
+  - { offset: 0x65165, size: 0x8, addend: 0x0, symName: '+[GNUtilities parseQueryParamsWithUrl:]', symObjAddr: 0x0, symBinAddr: 0x8497, symSize: 0x2F5 }
+  - { offset: 0x6538E, size: 0x8, addend: 0x0, symName: '+[GNUtilities colorFromHexString:]', symObjAddr: 0x2F5, symBinAddr: 0x878C, symSize: 0x133 }
+  - { offset: 0x65488, size: 0x8, addend: 0x0, symName: '+[GNUtilities url:matchesUrl:]', symObjAddr: 0x428, symBinAddr: 0x88BF, symSize: 0x10C }
+  - { offset: 0x6565D, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig sharedAppConfig]', symObjAddr: 0x0, symBinAddr: 0x89CB, symSize: 0x126 }
+  - { offset: 0x65670, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig sharedAppConfig]', symObjAddr: 0x0, symBinAddr: 0x89CB, symSize: 0x126 }
+  - { offset: 0x6569A, size: 0x8, addend: 0x0, symName: _sharedAppConfig.sharedAppConfig, symObjAddr: 0x7C720, symBinAddr: 0x45838, symSize: 0x0 }
+  - { offset: 0x67871, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig getMobileProvision]', symObjAddr: 0x11408, symBinAddr: 0x19DB5, symSize: 0x2CC }
+  - { offset: 0x6789D, size: 0x8, addend: 0x0, symName: _getMobileProvision.mobileProvision, symObjAddr: 0x7C728, symBinAddr: 0x45840, symSize: 0x0 }
+  - { offset: 0x67BAA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setupFromJsonFiles]', symObjAddr: 0x126, symBinAddr: 0x8AF1, symSize: 0x481 }
+  - { offset: 0x67EC7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processConfig]', symObjAddr: 0x5A7, symBinAddr: 0x8F72, symSize: 0xC334 }
+  - { offset: 0x70B26, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xC8DB, symBinAddr: 0x152A6, symSize: 0x16 }
+  - { offset: 0x70B4B, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xC8F1, symBinAddr: 0x152BC, symSize: 0xF }
+  - { offset: 0x70B76, size: 0x8, addend: 0x0, symName: '___34-[GoNativeAppConfig processConfig]_block_invoke', symObjAddr: 0xC900, symBinAddr: 0x152CB, symSize: 0x26B }
+  - { offset: 0x70DDD, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40r, symObjAddr: 0xCB6B, symBinAddr: 0x15536, symSize: 0x30 }
+  - { offset: 0x70E12, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40r, symObjAddr: 0xCB9B, symBinAddr: 0x15566, symSize: 0x27 }
+  - { offset: 0x70E3D, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig urlForOtaConfig]', symObjAddr: 0xCBC2, symBinAddr: 0x1558D, symSize: 0xFB }
+  - { offset: 0x70F53, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig urlForSimulatorFile:]', symObjAddr: 0xCCBD, symBinAddr: 0x15688, symSize: 0x1B2 }
+  - { offset: 0x7113D, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig urlForSimulatorConfig]', symObjAddr: 0xCE6F, symBinAddr: 0x1583A, symSize: 0x20 }
+  - { offset: 0x7117D, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig urlForSimulatorIcon]', symObjAddr: 0xCE8F, symBinAddr: 0x1585A, symSize: 0x20 }
+  - { offset: 0x711BD, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig urlForSimulatorSidebarIcon]', symObjAddr: 0xCEAF, symBinAddr: 0x1587A, symSize: 0x20 }
+  - { offset: 0x711FD, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig urlForSimulatorNavTitleIcon]', symObjAddr: 0xCECF, symBinAddr: 0x1589A, symSize: 0x20 }
+  - { offset: 0x7123D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig getSidebarNavigation]', symObjAddr: 0xCEEF, symBinAddr: 0x158BA, symSize: 0x12 }
+  - { offset: 0x71288, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig initialURL]', symObjAddr: 0xCF01, symBinAddr: 0x158CC, symSize: 0x100 }
+  - { offset: 0x713CD, size: 0x8, addend: 0x0, symName: '___31-[GoNativeAppConfig initialURL]_block_invoke', symObjAddr: 0xD001, symBinAddr: 0x159CC, symSize: 0x51 }
+  - { offset: 0x71433, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processSidebarNav:]', symObjAddr: 0xD070, symBinAddr: 0x15A1D, symSize: 0xBBB }
+  - { offset: 0x71C2A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processSegmentedControl:]', symObjAddr: 0xDC2B, symBinAddr: 0x165D8, symSize: 0x131 }
+  - { offset: 0x71D30, size: 0x8, addend: 0x0, symName: '___45-[GoNativeAppConfig processSegmentedControl:]_block_invoke', symObjAddr: 0xDD5C, symBinAddr: 0x16709, symSize: 0x5B }
+  - { offset: 0x71D96, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processMenus:]', symObjAddr: 0xDDB7, symBinAddr: 0x16764, symSize: 0x45F }
+  - { offset: 0x72005, size: 0x8, addend: 0x0, symName: '___34-[GoNativeAppConfig processMenus:]_block_invoke', symObjAddr: 0xE216, symBinAddr: 0x16BC3, symSize: 0x5B }
+  - { offset: 0x7206B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSidebarNavigation:]', symObjAddr: 0xE271, symBinAddr: 0x16C1E, symSize: 0x4E6 }
+  - { offset: 0x72363, size: 0x8, addend: 0x0, symName: '___42-[GoNativeAppConfig setSidebarNavigation:]_block_invoke', symObjAddr: 0xE757, symBinAddr: 0x17104, symSize: 0x5B }
+  - { offset: 0x723C9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSidebarNavigation:persist:]', symObjAddr: 0xE7B2, symBinAddr: 0x1715F, symSize: 0x194 }
+  - { offset: 0x72537, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNavigationTitles:persist:]', symObjAddr: 0xE946, symBinAddr: 0x172F3, symSize: 0x129 }
+  - { offset: 0x7268E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNavigationLevels:persist:]', symObjAddr: 0xEA6F, symBinAddr: 0x1741C, symSize: 0x17B }
+  - { offset: 0x727FB, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMaxWindows:persist:autoClose:]', symObjAddr: 0xEBEA, symBinAddr: 0x17597, symSize: 0x138 }
+  - { offset: 0x7290E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSplashPage:splashPageRegex:]', symObjAddr: 0xED22, symBinAddr: 0x176CF, symSize: 0xF0 }
+  - { offset: 0x729EC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processTabNavigation:]', symObjAddr: 0xEE12, symBinAddr: 0x177BF, symSize: 0x7B2 }
+  - { offset: 0x72ED4, size: 0x8, addend: 0x0, symName: '___42-[GoNativeAppConfig processTabNavigation:]_block_invoke', symObjAddr: 0xF5C4, symBinAddr: 0x17F71, symSize: 0x5B }
+  - { offset: 0x72F3A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processActions:]', symObjAddr: 0xF61F, symBinAddr: 0x17FCC, symSize: 0x78B }
+  - { offset: 0x733E6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processNavigationLevels:]', symObjAddr: 0xFDAA, symBinAddr: 0x18757, symSize: 0x47D }
+  - { offset: 0x736D1, size: 0x8, addend: 0x0, symName: '___45-[GoNativeAppConfig processNavigationLevels:]_block_invoke', symObjAddr: 0x10227, symBinAddr: 0x18BD4, symSize: 0x5B }
+  - { offset: 0x73737, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processNavigationTitles:]', symObjAddr: 0x10282, symBinAddr: 0x18C2F, symSize: 0x57A }
+  - { offset: 0x73AE6, size: 0x8, addend: 0x0, symName: '___45-[GoNativeAppConfig processNavigationTitles:]_block_invoke', symObjAddr: 0x107FC, symBinAddr: 0x191A9, symSize: 0x5B }
+  - { offset: 0x73B4C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processWebViewPools:]', symObjAddr: 0x10857, symBinAddr: 0x19204, symSize: 0xB1 }
+  - { offset: 0x73C14, size: 0x8, addend: 0x0, symName: '___41-[GoNativeAppConfig processWebViewPools:]_block_invoke', symObjAddr: 0x10908, symBinAddr: 0x192B5, symSize: 0x5B }
+  - { offset: 0x73C7A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig shouldProcessJsBridge]', symObjAddr: 0x10963, symBinAddr: 0x19310, symSize: 0x69 }
+  - { offset: 0x73CF3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig processUserAgentRegexes:]', symObjAddr: 0x109CC, symBinAddr: 0x19379, symSize: 0x39B }
+  - { offset: 0x73F5B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig userAgentForUrl:]', symObjAddr: 0x10D67, symBinAddr: 0x19714, symSize: 0x199 }
+  - { offset: 0x740D3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig shouldShowSidebarForUrl:]', symObjAddr: 0x10F00, symBinAddr: 0x198AD, symSize: 0x216 }
+  - { offset: 0x7429F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig write:toFile:]', symObjAddr: 0x11116, symBinAddr: 0x19AC3, symSize: 0x82 }
+  - { offset: 0x7436D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig readFromFile:]', symObjAddr: 0x11198, symBinAddr: 0x19B45, symSize: 0x57 }
+  - { offset: 0x74404, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig deleteFile:]', symObjAddr: 0x111EF, symBinAddr: 0x19B9C, symSize: 0xA1 }
+  - { offset: 0x744F9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig getUrlForConfigFile:]', symObjAddr: 0x11290, symBinAddr: 0x19C3D, symSize: 0x178 }
+  - { offset: 0x74698, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sanitizeForJSON:]', symObjAddr: 0x116D4, symBinAddr: 0x1A081, symSize: 0x592 }
+  - { offset: 0x74A4D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig releaseMode]', symObjAddr: 0x11C66, symBinAddr: 0x1A613, symSize: 0x1A8 }
+  - { offset: 0x74BA6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig releaseModeString]', symObjAddr: 0x11E0E, symBinAddr: 0x1A7BB, symSize: 0x32 }
+  - { offset: 0x74BF3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig getString:]', symObjAddr: 0x11E40, symBinAddr: 0x1A7ED, symSize: 0x1237 }
+  - { offset: 0x75B41, size: 0x8, addend: 0x0, symName: '___31-[GoNativeAppConfig getString:]_block_invoke', symObjAddr: 0x13077, symBinAddr: 0x1BA24, symSize: 0x121 }
+  - { offset: 0x75C93, size: 0x8, addend: 0x0, symName: '___31-[GoNativeAppConfig getString:]_block_invoke.1848', symObjAddr: 0x13198, symBinAddr: 0x1BB45, symSize: 0x11C3 }
+  - { offset: 0x767F6, size: 0x8, addend: 0x0, symName: '___31-[GoNativeAppConfig getString:]_block_invoke_2', symObjAddr: 0x1435B, symBinAddr: 0x1CD08, symSize: 0x170 }
+  - { offset: 0x76976, size: 0x8, addend: 0x0, symName: '___31-[GoNativeAppConfig getString:]_block_invoke.1925', symObjAddr: 0x14515, symBinAddr: 0x1CE78, symSize: 0xA2 }
+  - { offset: 0x76A08, size: 0x8, addend: 0x0, symName: '___31-[GoNativeAppConfig getString:]_block_invoke_2.1936', symObjAddr: 0x145B7, symBinAddr: 0x1CF1A, symSize: 0xA2 }
+  - { offset: 0x76A9A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig initializeRegexRules:]', symObjAddr: 0x14659, symBinAddr: 0x1CFBC, symSize: 0x10D }
+  - { offset: 0x76B91, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNewRegexRules:regexRulesArray:]', symObjAddr: 0x14766, symBinAddr: 0x1D0C9, symSize: 0x3E4 }
+  - { offset: 0x76E44, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig getRegexRuleForURL:rules:]', symObjAddr: 0x14B4A, symBinAddr: 0x1D4AD, symSize: 0x523 }
+  - { offset: 0x77164, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig createRegexRulesFromArray:]', symObjAddr: 0x1506D, symBinAddr: 0x1D9D0, symSize: 0x603 }
+  - { offset: 0x77627, size: 0x8, addend: 0x0, symName: '+[GoNativeAppConfig arrayOfRegexesFromObject:]', symObjAddr: 0x15670, symBinAddr: 0x1DFD3, symSize: 0x27D }
+  - { offset: 0x777F5, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig updateSplashPageConfigFile:]', symObjAddr: 0x158ED, symBinAddr: 0x1E250, symSize: 0xD8 }
+  - { offset: 0x778DF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig configError]', symObjAddr: 0x159C5, symBinAddr: 0x1E328, symSize: 0x14 }
+  - { offset: 0x77916, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setConfigError:]', symObjAddr: 0x159D9, symBinAddr: 0x1E33C, symSize: 0xF }
+  - { offset: 0x77955, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setInitialURL:]', symObjAddr: 0x159E8, symBinAddr: 0x1E34B, symSize: 0x14 }
+  - { offset: 0x77996, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig initialHost]', symObjAddr: 0x159FC, symBinAddr: 0x1E35F, symSize: 0x14 }
+  - { offset: 0x779CD, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setInitialHost:]', symObjAddr: 0x15A10, symBinAddr: 0x1E373, symSize: 0xF }
+  - { offset: 0x77A0C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appName]', symObjAddr: 0x15A1F, symBinAddr: 0x1E382, symSize: 0x14 }
+  - { offset: 0x77A43, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppName:]', symObjAddr: 0x15A33, symBinAddr: 0x1E396, symSize: 0xF }
+  - { offset: 0x77A82, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig publicKey]', symObjAddr: 0x15A42, symBinAddr: 0x1E3A5, symSize: 0x14 }
+  - { offset: 0x77AB9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setPublicKey:]', symObjAddr: 0x15A56, symBinAddr: 0x1E3B9, symSize: 0xF }
+  - { offset: 0x77AF8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig userAgentAdd]', symObjAddr: 0x15A65, symBinAddr: 0x1E3C8, symSize: 0x14 }
+  - { offset: 0x77B2F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUserAgentAdd:]', symObjAddr: 0x15A79, symBinAddr: 0x1E3DC, symSize: 0xF }
+  - { offset: 0x77B6E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig forceUserAgent]', symObjAddr: 0x15A88, symBinAddr: 0x1E3EB, symSize: 0x14 }
+  - { offset: 0x77BA5, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setForceUserAgent:]', symObjAddr: 0x15A9C, symBinAddr: 0x1E3FF, symSize: 0xF }
+  - { offset: 0x77BE4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig userAgent]', symObjAddr: 0x15AAB, symBinAddr: 0x1E40E, symSize: 0x14 }
+  - { offset: 0x77C1B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUserAgent:]', symObjAddr: 0x15ABF, symBinAddr: 0x1E422, symSize: 0xF }
+  - { offset: 0x77C5A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig userAgentReady]', symObjAddr: 0x15ACE, symBinAddr: 0x1E431, symSize: 0xB }
+  - { offset: 0x77C8F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUserAgentReady:]', symObjAddr: 0x15AD9, symBinAddr: 0x1E43C, symSize: 0x9 }
+  - { offset: 0x77CCC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig userAgentRegexes]', symObjAddr: 0x15AE2, symBinAddr: 0x1E445, symSize: 0x14 }
+  - { offset: 0x77D03, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUserAgentRegexes:]', symObjAddr: 0x15AF6, symBinAddr: 0x1E459, symSize: 0xF }
+  - { offset: 0x77D42, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig userAgentStrings]', symObjAddr: 0x15B05, symBinAddr: 0x1E468, symSize: 0x14 }
+  - { offset: 0x77D79, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUserAgentStrings:]', symObjAddr: 0x15B19, symBinAddr: 0x1E47C, symSize: 0xF }
+  - { offset: 0x77DB8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig useWKWebView]', symObjAddr: 0x15B28, symBinAddr: 0x1E48B, symSize: 0xB }
+  - { offset: 0x77DED, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUseWKWebView:]', symObjAddr: 0x15B33, symBinAddr: 0x1E496, symSize: 0x9 }
+  - { offset: 0x77E2A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig forceSessionCookieExpiry]', symObjAddr: 0x15B3C, symBinAddr: 0x1E49F, symSize: 0xD }
+  - { offset: 0x77E5F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setForceSessionCookieExpiry:]', symObjAddr: 0x15B49, symBinAddr: 0x1E4AC, symSize: 0xD }
+  - { offset: 0x77E9C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig replaceStrings]', symObjAddr: 0x15B56, symBinAddr: 0x1E4B9, symSize: 0x14 }
+  - { offset: 0x77ED3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setReplaceStrings:]', symObjAddr: 0x15B6A, symBinAddr: 0x1E4CD, symSize: 0xF }
+  - { offset: 0x77F12, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig disableConfigUpdater]', symObjAddr: 0x15B79, symBinAddr: 0x1E4DC, symSize: 0xB }
+  - { offset: 0x77F47, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setDisableConfigUpdater:]', symObjAddr: 0x15B84, symBinAddr: 0x1E4E7, symSize: 0x9 }
+  - { offset: 0x77F84, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig disableEventRecorder]', symObjAddr: 0x15B8D, symBinAddr: 0x1E4F0, symSize: 0xB }
+  - { offset: 0x77FB9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setDisableEventRecorder:]', symObjAddr: 0x15B98, symBinAddr: 0x1E4FB, symSize: 0x9 }
+  - { offset: 0x77FF6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig enableWindowOpen]', symObjAddr: 0x15BA1, symBinAddr: 0x1E504, symSize: 0xB }
+  - { offset: 0x7802B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setEnableWindowOpen:]', symObjAddr: 0x15BAC, symBinAddr: 0x1E50F, symSize: 0x9 }
+  - { offset: 0x78068, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig forceScreenOrientation]', symObjAddr: 0x15BB5, symBinAddr: 0x1E518, symSize: 0xD }
+  - { offset: 0x7809D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setForceScreenOrientation:]', symObjAddr: 0x15BC2, symBinAddr: 0x1E525, symSize: 0xD }
+  - { offset: 0x780DA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig keepScreenOn]', symObjAddr: 0x15BCF, symBinAddr: 0x1E532, symSize: 0xB }
+  - { offset: 0x7810F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setKeepScreenOn:]', symObjAddr: 0x15BDA, symBinAddr: 0x1E53D, symSize: 0x9 }
+  - { offset: 0x7814C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosFullScreenWebview]', symObjAddr: 0x15BE3, symBinAddr: 0x1E546, symSize: 0xB }
+  - { offset: 0x78181, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosFullScreenWebview:]', symObjAddr: 0x15BEE, symBinAddr: 0x1E551, symSize: 0x9 }
+  - { offset: 0x781BE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig showKeyboardAccessoryView]', symObjAddr: 0x15BF7, symBinAddr: 0x1E55A, symSize: 0xB }
+  - { offset: 0x781F3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setShowKeyboardAccessoryView:]', symObjAddr: 0x15C02, symBinAddr: 0x1E565, symSize: 0x9 }
+  - { offset: 0x78230, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig customHeaders]', symObjAddr: 0x15C0B, symBinAddr: 0x1E56E, symSize: 0x14 }
+  - { offset: 0x78267, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCustomHeaders:]', symObjAddr: 0x15C1F, symBinAddr: 0x1E582, symSize: 0xF }
+  - { offset: 0x782A6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig nativeBridgeUrls]', symObjAddr: 0x15C2E, symBinAddr: 0x1E591, symSize: 0x14 }
+  - { offset: 0x782DD, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNativeBridgeUrls:]', symObjAddr: 0x15C42, symBinAddr: 0x1E5A5, symSize: 0xF }
+  - { offset: 0x7831C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig listeners]', symObjAddr: 0x15C51, symBinAddr: 0x1E5B4, symSize: 0x14 }
+  - { offset: 0x78353, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setListeners:]', symObjAddr: 0x15C65, symBinAddr: 0x1E5C8, symSize: 0xF }
+  - { offset: 0x78392, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig injectMedianJS]', symObjAddr: 0x15C74, symBinAddr: 0x1E5D7, symSize: 0xB }
+  - { offset: 0x783C7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setInjectMedianJS:]', symObjAddr: 0x15C7F, symBinAddr: 0x1E5E2, symSize: 0x9 }
+  - { offset: 0x78404, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig enableWebConsoleLogs]', symObjAddr: 0x15C88, symBinAddr: 0x1E5EB, symSize: 0xB }
+  - { offset: 0x78439, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setEnableWebConsoleLogs:]', symObjAddr: 0x15C93, symBinAddr: 0x1E5F6, symSize: 0x9 }
+  - { offset: 0x78476, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig contextMenuEnabled]', symObjAddr: 0x15C9C, symBinAddr: 0x1E5FF, symSize: 0xB }
+  - { offset: 0x784AB, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setContextMenuEnabled:]', symObjAddr: 0x15CA7, symBinAddr: 0x1E60A, symSize: 0x9 }
+  - { offset: 0x784E8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig contextMenuLinkActions]', symObjAddr: 0x15CB0, symBinAddr: 0x1E613, symSize: 0x14 }
+  - { offset: 0x7851F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setContextMenuLinkActions:]', symObjAddr: 0x15CC4, symBinAddr: 0x1E627, symSize: 0xF }
+  - { offset: 0x7855E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iOSRequestATTConsentOnLoad]', symObjAddr: 0x15CD3, symBinAddr: 0x1E636, symSize: 0xB }
+  - { offset: 0x78593, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIOSRequestATTConsentOnLoad:]', symObjAddr: 0x15CDE, symBinAddr: 0x1E641, symSize: 0x9 }
+  - { offset: 0x785D0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig menus]', symObjAddr: 0x15CE7, symBinAddr: 0x1E64A, symSize: 0x14 }
+  - { offset: 0x78607, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMenus:]', symObjAddr: 0x15CFB, symBinAddr: 0x1E65E, symSize: 0xF }
+  - { offset: 0x78646, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginDetectionURL]', symObjAddr: 0x15D0A, symBinAddr: 0x1E66D, symSize: 0x14 }
+  - { offset: 0x7867D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginDetectionURL:]', symObjAddr: 0x15D1E, symBinAddr: 0x1E681, symSize: 0xF }
+  - { offset: 0x786BC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginDetectRegexes]', symObjAddr: 0x15D2D, symBinAddr: 0x1E690, symSize: 0x14 }
+  - { offset: 0x786F3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginDetectRegexes:]', symObjAddr: 0x15D41, symBinAddr: 0x1E6A4, symSize: 0xF }
+  - { offset: 0x78732, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginDetectLocations]', symObjAddr: 0x15D50, symBinAddr: 0x1E6B3, symSize: 0x14 }
+  - { offset: 0x78769, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginDetectLocations:]', symObjAddr: 0x15D64, symBinAddr: 0x1E6C7, symSize: 0xF }
+  - { offset: 0x787A8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig showNavigationMenu]', symObjAddr: 0x15D73, symBinAddr: 0x1E6D6, symSize: 0xB }
+  - { offset: 0x787DD, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setShowNavigationMenu:]', symObjAddr: 0x15D7E, symBinAddr: 0x1E6E1, symSize: 0x9 }
+  - { offset: 0x7881A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sidebarEnabledRegexes]', symObjAddr: 0x15D87, symBinAddr: 0x1E6EA, symSize: 0x14 }
+  - { offset: 0x78851, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSidebarEnabledRegexes:]', symObjAddr: 0x15D9B, symBinAddr: 0x1E6FE, symSize: 0xF }
+  - { offset: 0x78890, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sidebarIsEnabled]', symObjAddr: 0x15DAA, symBinAddr: 0x1E70D, symSize: 0x14 }
+  - { offset: 0x788C7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSidebarIsEnabled:]', symObjAddr: 0x15DBE, symBinAddr: 0x1E721, symSize: 0xF }
+  - { offset: 0x78906, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sidebarMenuIcon]', symObjAddr: 0x15DCD, symBinAddr: 0x1E730, symSize: 0x14 }
+  - { offset: 0x7893D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSidebarMenuIcon:]', symObjAddr: 0x15DE1, symBinAddr: 0x1E744, symSize: 0xF }
+  - { offset: 0x7897C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig navStructureLevels]', symObjAddr: 0x15DF0, symBinAddr: 0x1E753, symSize: 0x14 }
+  - { offset: 0x789B3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNavStructureLevels:]', symObjAddr: 0x15E04, symBinAddr: 0x1E767, symSize: 0xF }
+  - { offset: 0x789F2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig navTitles]', symObjAddr: 0x15E13, symBinAddr: 0x1E776, symSize: 0x14 }
+  - { offset: 0x78A29, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNavTitles:]', symObjAddr: 0x15E27, symBinAddr: 0x1E78A, symSize: 0xF }
+  - { offset: 0x78A68, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig regexRules]', symObjAddr: 0x15E36, symBinAddr: 0x1E799, symSize: 0x14 }
+  - { offset: 0x78A9F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setRegexRules:]', symObjAddr: 0x15E4A, symBinAddr: 0x1E7AD, symSize: 0xF }
+  - { offset: 0x78ADE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig redirects]', symObjAddr: 0x15E59, symBinAddr: 0x1E7BC, symSize: 0x14 }
+  - { offset: 0x78B15, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setRedirects:]', symObjAddr: 0x15E6D, symBinAddr: 0x1E7D0, symSize: 0xF }
+  - { offset: 0x78B54, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig profilePickerJS]', symObjAddr: 0x15E7C, symBinAddr: 0x1E7DF, symSize: 0x14 }
+  - { offset: 0x78B8B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setProfilePickerJS:]', symObjAddr: 0x15E90, symBinAddr: 0x1E7F3, symSize: 0xF }
+  - { offset: 0x78BCA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig userIdRegex]', symObjAddr: 0x15E9F, symBinAddr: 0x1E802, symSize: 0x14 }
+  - { offset: 0x78C01, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUserIdRegex:]', symObjAddr: 0x15EB3, symBinAddr: 0x1E816, symSize: 0xF }
+  - { offset: 0x78C40, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig useWebpageTitle]', symObjAddr: 0x15EC2, symBinAddr: 0x1E825, symSize: 0xB }
+  - { offset: 0x78C75, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUseWebpageTitle:]', symObjAddr: 0x15ECD, symBinAddr: 0x1E830, symSize: 0x9 }
+  - { offset: 0x78CB2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig segmentedControlItems]', symObjAddr: 0x15ED6, symBinAddr: 0x1E839, symSize: 0x14 }
+  - { offset: 0x78CE9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSegmentedControlItems:]', symObjAddr: 0x15EEA, symBinAddr: 0x1E84D, symSize: 0xF }
+  - { offset: 0x78D28, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig customUrlScheme]', symObjAddr: 0x15EF9, symBinAddr: 0x1E85C, symSize: 0x14 }
+  - { offset: 0x78D5F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCustomUrlScheme:]', symObjAddr: 0x15F0D, symBinAddr: 0x1E870, symSize: 0xF }
+  - { offset: 0x78D9E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig disableDocumentOpenWith]', symObjAddr: 0x15F1C, symBinAddr: 0x1E87F, symSize: 0xB }
+  - { offset: 0x78DD3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setDisableDocumentOpenWith:]', symObjAddr: 0x15F27, symBinAddr: 0x1E88A, symSize: 0x9 }
+  - { offset: 0x78E10, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig windowOpenHideNavbar]', symObjAddr: 0x15F30, symBinAddr: 0x1E893, symSize: 0xB }
+  - { offset: 0x78E45, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setWindowOpenHideNavbar:]', symObjAddr: 0x15F3B, symBinAddr: 0x1E89E, symSize: 0x9 }
+  - { offset: 0x78E82, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig tabMenus]', symObjAddr: 0x15F44, symBinAddr: 0x1E8A7, symSize: 0x14 }
+  - { offset: 0x78EB9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTabMenus:]', symObjAddr: 0x15F58, symBinAddr: 0x1E8BB, symSize: 0xF }
+  - { offset: 0x78EF8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig tabMenuRegexes]', symObjAddr: 0x15F67, symBinAddr: 0x1E8CA, symSize: 0x14 }
+  - { offset: 0x78F2F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTabMenuRegexes:]', symObjAddr: 0x15F7B, symBinAddr: 0x1E8DE, symSize: 0xF }
+  - { offset: 0x78F6E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig tabMenuIDs]', symObjAddr: 0x15F8A, symBinAddr: 0x1E8ED, symSize: 0x14 }
+  - { offset: 0x78FA5, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTabMenuIDs:]', symObjAddr: 0x15F9E, symBinAddr: 0x1E901, symSize: 0xF }
+  - { offset: 0x78FE4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig actions]', symObjAddr: 0x15FAD, symBinAddr: 0x1E910, symSize: 0x14 }
+  - { offset: 0x7901B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setActions:]', symObjAddr: 0x15FC1, symBinAddr: 0x1E924, symSize: 0xF }
+  - { offset: 0x7905A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig actionSelection]', symObjAddr: 0x15FD0, symBinAddr: 0x1E933, symSize: 0x14 }
+  - { offset: 0x79091, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setActionSelection:]', symObjAddr: 0x15FE4, symBinAddr: 0x1E947, symSize: 0xF }
+  - { offset: 0x790D0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig toolbarEnabled]', symObjAddr: 0x15FF3, symBinAddr: 0x1E956, symSize: 0xB }
+  - { offset: 0x79105, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setToolbarEnabled:]', symObjAddr: 0x15FFE, symBinAddr: 0x1E961, symSize: 0x9 }
+  - { offset: 0x79142, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig toolbarVisibility]', symObjAddr: 0x16007, symBinAddr: 0x1E96A, symSize: 0xD }
+  - { offset: 0x79177, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setToolbarVisibility:]', symObjAddr: 0x16014, symBinAddr: 0x1E977, symSize: 0xD }
+  - { offset: 0x791B4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig toolbarVisibilityByPages]', symObjAddr: 0x16021, symBinAddr: 0x1E984, symSize: 0xD }
+  - { offset: 0x791E9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setToolbarVisibilityByPages:]', symObjAddr: 0x1602E, symBinAddr: 0x1E991, symSize: 0xD }
+  - { offset: 0x79226, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig toolbarVisibilityByBackButton]', symObjAddr: 0x1603B, symBinAddr: 0x1E99E, symSize: 0xD }
+  - { offset: 0x7925B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setToolbarVisibilityByBackButton:]', symObjAddr: 0x16048, symBinAddr: 0x1E9AB, symSize: 0xD }
+  - { offset: 0x79298, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig toolbarItems]', symObjAddr: 0x16055, symBinAddr: 0x1E9B8, symSize: 0x14 }
+  - { offset: 0x792CF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setToolbarItems:]', symObjAddr: 0x16069, symBinAddr: 0x1E9CC, symSize: 0xF }
+  - { offset: 0x7930E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig toolbarRegexes]', symObjAddr: 0x16078, symBinAddr: 0x1E9DB, symSize: 0x14 }
+  - { offset: 0x79345, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setToolbarRegexes:]', symObjAddr: 0x1608C, symBinAddr: 0x1E9EF, symSize: 0xF }
+  - { offset: 0x79384, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig pinchToZoom]', symObjAddr: 0x1609B, symBinAddr: 0x1E9FE, symSize: 0xB }
+  - { offset: 0x793B9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setPinchToZoom:]', symObjAddr: 0x160A6, symBinAddr: 0x1EA09, symSize: 0x9 }
+  - { offset: 0x793F6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig pullToRefresh]', symObjAddr: 0x160AF, symBinAddr: 0x1EA12, symSize: 0xB }
+  - { offset: 0x7942B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setPullToRefresh:]', symObjAddr: 0x160BA, symBinAddr: 0x1EA1D, symSize: 0x9 }
+  - { offset: 0x79468, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig swipeGestures]', symObjAddr: 0x160C3, symBinAddr: 0x1EA26, symSize: 0xB }
+  - { offset: 0x7949D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSwipeGestures:]', symObjAddr: 0x160CE, symBinAddr: 0x1EA31, symSize: 0x9 }
+  - { offset: 0x794DA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig swipeGesturesEdge]', symObjAddr: 0x160D7, symBinAddr: 0x1EA3A, symSize: 0xB }
+  - { offset: 0x7950F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSwipeGesturesEdge:]', symObjAddr: 0x160E2, symBinAddr: 0x1EA45, symSize: 0x9 }
+  - { offset: 0x7954C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig maxWindows]', symObjAddr: 0x160EB, symBinAddr: 0x1EA4E, symSize: 0xD }
+  - { offset: 0x79581, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMaxWindows:]', symObjAddr: 0x160F8, symBinAddr: 0x1EA5B, symSize: 0xD }
+  - { offset: 0x795BE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig maxWindowsAutoClose]', symObjAddr: 0x16105, symBinAddr: 0x1EA68, symSize: 0xB }
+  - { offset: 0x795F3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMaxWindowsAutoClose:]', symObjAddr: 0x16110, symBinAddr: 0x1EA73, symSize: 0x9 }
+  - { offset: 0x79630, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosShowOfflinePage]', symObjAddr: 0x16119, symBinAddr: 0x1EA7C, symSize: 0xB }
+  - { offset: 0x79665, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosShowOfflinePage:]', symObjAddr: 0x16124, symBinAddr: 0x1EA87, symSize: 0x9 }
+  - { offset: 0x796A2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosConnectionOfflineTime]', symObjAddr: 0x1612D, symBinAddr: 0x1EA90, symSize: 0x14 }
+  - { offset: 0x796D9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosConnectionOfflineTime:]', symObjAddr: 0x16141, symBinAddr: 0x1EAA4, symSize: 0xF }
+  - { offset: 0x79718, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig hasCustomJS]', symObjAddr: 0x16150, symBinAddr: 0x1EAB3, symSize: 0xB }
+  - { offset: 0x7974D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setHasCustomJS:]', symObjAddr: 0x1615B, symBinAddr: 0x1EABE, symSize: 0x9 }
+  - { offset: 0x7978A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig hasIosCustomJS]', symObjAddr: 0x16164, symBinAddr: 0x1EAC7, symSize: 0xB }
+  - { offset: 0x797BF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setHasIosCustomJS:]', symObjAddr: 0x1616F, symBinAddr: 0x1EAD2, symSize: 0x9 }
+  - { offset: 0x797FC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosTheme]', symObjAddr: 0x16178, symBinAddr: 0x1EADB, symSize: 0x14 }
+  - { offset: 0x79833, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosTheme:]', symObjAddr: 0x1618C, symBinAddr: 0x1EAEF, symSize: 0xF }
+  - { offset: 0x79872, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosDarkMode]', symObjAddr: 0x1619B, symBinAddr: 0x1EAFE, symSize: 0x14 }
+  - { offset: 0x798A9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosDarkMode:]', symObjAddr: 0x161AF, symBinAddr: 0x1EB12, symSize: 0xF }
+  - { offset: 0x798E8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig hasCustomCSS]', symObjAddr: 0x161BE, symBinAddr: 0x1EB21, symSize: 0xB }
+  - { offset: 0x7991D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setHasCustomCSS:]', symObjAddr: 0x161C9, symBinAddr: 0x1EB2C, symSize: 0x9 }
+  - { offset: 0x7995A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig hasIosCustomCSS]', symObjAddr: 0x161D2, symBinAddr: 0x1EB35, symSize: 0xB }
+  - { offset: 0x7998F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setHasIosCustomCSS:]', symObjAddr: 0x161DD, symBinAddr: 0x1EB40, symSize: 0x9 }
+  - { offset: 0x799CC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig forceViewportWidth]', symObjAddr: 0x161E6, symBinAddr: 0x1EB49, symSize: 0x14 }
+  - { offset: 0x79A03, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setForceViewportWidth:]', symObjAddr: 0x161FA, symBinAddr: 0x1EB5D, symSize: 0xF }
+  - { offset: 0x79A42, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig stringViewport]', symObjAddr: 0x16209, symBinAddr: 0x1EB6C, symSize: 0x14 }
+  - { offset: 0x79A79, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setStringViewport:]', symObjAddr: 0x1621D, symBinAddr: 0x1EB80, symSize: 0xF }
+  - { offset: 0x79AB8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig tintColor]', symObjAddr: 0x1622C, symBinAddr: 0x1EB8F, symSize: 0x14 }
+  - { offset: 0x79AEF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTintColor:]', symObjAddr: 0x16240, symBinAddr: 0x1EBA3, symSize: 0xF }
+  - { offset: 0x79B2E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig tintColorDark]', symObjAddr: 0x1624F, symBinAddr: 0x1EBB2, symSize: 0x14 }
+  - { offset: 0x79B65, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTintColorDark:]', symObjAddr: 0x16263, symBinAddr: 0x1EBC6, symSize: 0xF }
+  - { offset: 0x79BA4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig titleTextColor]', symObjAddr: 0x16272, symBinAddr: 0x1EBD5, symSize: 0x14 }
+  - { offset: 0x79BDB, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTitleTextColor:]', symObjAddr: 0x16286, symBinAddr: 0x1EBE9, symSize: 0xF }
+  - { offset: 0x79C1A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig titleTextColorDark]', symObjAddr: 0x16295, symBinAddr: 0x1EBF8, symSize: 0x14 }
+  - { offset: 0x79C51, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTitleTextColorDark:]', symObjAddr: 0x162A9, symBinAddr: 0x1EC0C, symSize: 0xF }
+  - { offset: 0x79C90, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosStatusBarBackgroundColor]', symObjAddr: 0x162B8, symBinAddr: 0x1EC1B, symSize: 0x14 }
+  - { offset: 0x79CC7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosStatusBarBackgroundColor:]', symObjAddr: 0x162CC, symBinAddr: 0x1EC2F, symSize: 0xF }
+  - { offset: 0x79D06, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosStatusBarBackgroundColorDark]', symObjAddr: 0x162DB, symBinAddr: 0x1EC3E, symSize: 0x14 }
+  - { offset: 0x79D3D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosStatusBarBackgroundColorDark:]', symObjAddr: 0x162EF, symBinAddr: 0x1EC52, symSize: 0xF }
+  - { offset: 0x79D7C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosEnableBlurInStatusBar]', symObjAddr: 0x162FE, symBinAddr: 0x1EC61, symSize: 0xB }
+  - { offset: 0x79DB1, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosEnableBlurInStatusBar:]', symObjAddr: 0x16309, symBinAddr: 0x1EC6C, symSize: 0x9 }
+  - { offset: 0x79DEE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosEnableOverlayInStatusBar]', symObjAddr: 0x16312, symBinAddr: 0x1EC75, symSize: 0xB }
+  - { offset: 0x79E23, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosEnableOverlayInStatusBar:]', symObjAddr: 0x1631D, symBinAddr: 0x1EC80, symSize: 0x9 }
+  - { offset: 0x79E60, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosStatusBarStyle]', symObjAddr: 0x16326, symBinAddr: 0x1EC89, symSize: 0x14 }
+  - { offset: 0x79E97, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosStatusBarStyle:]', symObjAddr: 0x1633A, symBinAddr: 0x1EC9D, symSize: 0xF }
+  - { offset: 0x79ED6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosNavigationBarTintColor]', symObjAddr: 0x16349, symBinAddr: 0x1ECAC, symSize: 0x14 }
+  - { offset: 0x79F0D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosNavigationBarTintColor:]', symObjAddr: 0x1635D, symBinAddr: 0x1ECC0, symSize: 0xF }
+  - { offset: 0x79F4C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosNavigationBarTintColorDark]', symObjAddr: 0x1636C, symBinAddr: 0x1ECCF, symSize: 0x14 }
+  - { offset: 0x79F83, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosNavigationBarTintColorDark:]', symObjAddr: 0x16380, symBinAddr: 0x1ECE3, symSize: 0xF }
+  - { offset: 0x79FC2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosTabBarTintColor]', symObjAddr: 0x1638F, symBinAddr: 0x1ECF2, symSize: 0x14 }
+  - { offset: 0x79FF9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosTabBarTintColor:]', symObjAddr: 0x163A3, symBinAddr: 0x1ED06, symSize: 0xF }
+  - { offset: 0x7A038, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosTabBarTintColorDark]', symObjAddr: 0x163B2, symBinAddr: 0x1ED15, symSize: 0x14 }
+  - { offset: 0x7A06F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosTabBarTintColorDark:]', symObjAddr: 0x163C6, symBinAddr: 0x1ED29, symSize: 0xF }
+  - { offset: 0x7A0AE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig showToolbar]', symObjAddr: 0x163D5, symBinAddr: 0x1ED38, symSize: 0xB }
+  - { offset: 0x7A0E3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setShowToolbar:]', symObjAddr: 0x163E0, symBinAddr: 0x1ED43, symSize: 0x9 }
+  - { offset: 0x7A120, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig showNavigationBar]', symObjAddr: 0x163E9, symBinAddr: 0x1ED4C, symSize: 0xB }
+  - { offset: 0x7A155, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setShowNavigationBar:]', symObjAddr: 0x163F4, symBinAddr: 0x1ED57, symSize: 0x9 }
+  - { offset: 0x7A192, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig isNavigationTitleImage]', symObjAddr: 0x163FD, symBinAddr: 0x1ED60, symSize: 0xB }
+  - { offset: 0x7A1C7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIsNavigationTitleImage:]', symObjAddr: 0x16408, symBinAddr: 0x1ED6B, symSize: 0x9 }
+  - { offset: 0x7A204, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig menuAnimationDuration]', symObjAddr: 0x16411, symBinAddr: 0x1ED74, symSize: 0x14 }
+  - { offset: 0x7A23B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMenuAnimationDuration:]', symObjAddr: 0x16425, symBinAddr: 0x1ED88, symSize: 0xF }
+  - { offset: 0x7A27A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig interactiveDelay]', symObjAddr: 0x16434, symBinAddr: 0x1ED97, symSize: 0x14 }
+  - { offset: 0x7A2B1, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setInteractiveDelay:]', symObjAddr: 0x16448, symBinAddr: 0x1EDAB, symSize: 0xF }
+  - { offset: 0x7A2F0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosSidebarFont]', symObjAddr: 0x16457, symBinAddr: 0x1EDBA, symSize: 0x14 }
+  - { offset: 0x7A327, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosSidebarFont:]', symObjAddr: 0x1646B, symBinAddr: 0x1EDCE, symSize: 0xF }
+  - { offset: 0x7A366, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosSidebarTextColor]', symObjAddr: 0x1647A, symBinAddr: 0x1EDDD, symSize: 0x14 }
+  - { offset: 0x7A39D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosSidebarTextColor:]', symObjAddr: 0x1648E, symBinAddr: 0x1EDF1, symSize: 0xF }
+  - { offset: 0x7A3DC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosSidebarTextColorDark]', symObjAddr: 0x1649D, symBinAddr: 0x1EE00, symSize: 0x14 }
+  - { offset: 0x7A413, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosSidebarTextColorDark:]', symObjAddr: 0x164B1, symBinAddr: 0x1EE14, symSize: 0xF }
+  - { offset: 0x7A452, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosSidebarBackgroundColor]', symObjAddr: 0x164C0, symBinAddr: 0x1EE23, symSize: 0x14 }
+  - { offset: 0x7A489, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosSidebarBackgroundColor:]', symObjAddr: 0x164D4, symBinAddr: 0x1EE37, symSize: 0xF }
+  - { offset: 0x7A4C8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosSidebarBackgroundColorDark]', symObjAddr: 0x164E3, symBinAddr: 0x1EE46, symSize: 0x14 }
+  - { offset: 0x7A4FF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosSidebarBackgroundColorDark:]', symObjAddr: 0x164F7, symBinAddr: 0x1EE5A, symSize: 0xF }
+  - { offset: 0x7A53E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig hideWebviewAlpha]', symObjAddr: 0x16506, symBinAddr: 0x1EE69, symSize: 0x14 }
+  - { offset: 0x7A575, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setHideWebviewAlpha:]', symObjAddr: 0x1651A, symBinAddr: 0x1EE7D, symSize: 0xF }
+  - { offset: 0x7A5B4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig disableAnimations]', symObjAddr: 0x16529, symBinAddr: 0x1EE8C, symSize: 0xB }
+  - { offset: 0x7A5E9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setDisableAnimations:]', symObjAddr: 0x16534, symBinAddr: 0x1EE97, symSize: 0x9 }
+  - { offset: 0x7A626, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iosAutoHideHomeIndicator]', symObjAddr: 0x1653D, symBinAddr: 0x1EEA0, symSize: 0xB }
+  - { offset: 0x7A65B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIosAutoHideHomeIndicator:]', symObjAddr: 0x16548, symBinAddr: 0x1EEAB, symSize: 0x9 }
+  - { offset: 0x7A698, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig dynamicTypeEnabled]', symObjAddr: 0x16551, symBinAddr: 0x1EEB4, symSize: 0xB }
+  - { offset: 0x7A6CD, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setDynamicTypeEnabled:]', symObjAddr: 0x1655C, symBinAddr: 0x1EEBF, symSize: 0x9 }
+  - { offset: 0x7A70A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig animatedSplashEnabled]', symObjAddr: 0x16565, symBinAddr: 0x1EEC8, symSize: 0xB }
+  - { offset: 0x7A73F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAnimatedSplashEnabled:]', symObjAddr: 0x16570, symBinAddr: 0x1EED3, symSize: 0x9 }
+  - { offset: 0x7A77C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig animatedSplashLoop]', symObjAddr: 0x16579, symBinAddr: 0x1EEDC, symSize: 0x14 }
+  - { offset: 0x7A7B3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAnimatedSplashLoop:]', symObjAddr: 0x1658D, symBinAddr: 0x1EEF0, symSize: 0xF }
+  - { offset: 0x7A7F2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig animatedSpinnerEnabled]', symObjAddr: 0x1659C, symBinAddr: 0x1EEFF, symSize: 0xB }
+  - { offset: 0x7A827, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAnimatedSpinnerEnabled:]', symObjAddr: 0x165A7, symBinAddr: 0x1EF0A, symSize: 0x9 }
+  - { offset: 0x7A864, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginConfig]', symObjAddr: 0x165B0, symBinAddr: 0x1EF13, symSize: 0x14 }
+  - { offset: 0x7A89B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginConfig:]', symObjAddr: 0x165C4, symBinAddr: 0x1EF27, symSize: 0xF }
+  - { offset: 0x7A8DA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginURL]', symObjAddr: 0x165D3, symBinAddr: 0x1EF36, symSize: 0x14 }
+  - { offset: 0x7A911, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginURL:]', symObjAddr: 0x165E7, symBinAddr: 0x1EF4A, symSize: 0xF }
+  - { offset: 0x7A950, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginIsFirstPage]', symObjAddr: 0x165F6, symBinAddr: 0x1EF59, symSize: 0xB }
+  - { offset: 0x7A985, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginIsFirstPage:]', symObjAddr: 0x16601, symBinAddr: 0x1EF64, symSize: 0x9 }
+  - { offset: 0x7A9C2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginLaunchBackground]', symObjAddr: 0x1660A, symBinAddr: 0x1EF6D, symSize: 0xB }
+  - { offset: 0x7A9F7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginLaunchBackground:]', symObjAddr: 0x16615, symBinAddr: 0x1EF78, symSize: 0x9 }
+  - { offset: 0x7AA34, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig loginIconImage]', symObjAddr: 0x1661E, symBinAddr: 0x1EF81, symSize: 0xB }
+  - { offset: 0x7AA69, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLoginIconImage:]', symObjAddr: 0x16629, symBinAddr: 0x1EF8C, symSize: 0x9 }
+  - { offset: 0x7AAA6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig signupURL]', symObjAddr: 0x16632, symBinAddr: 0x1EF95, symSize: 0x14 }
+  - { offset: 0x7AADD, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSignupURL:]', symObjAddr: 0x16646, symBinAddr: 0x1EFA9, symSize: 0xF }
+  - { offset: 0x7AB1C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig signupConfig]', symObjAddr: 0x16655, symBinAddr: 0x1EFB8, symSize: 0x14 }
+  - { offset: 0x7AB53, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSignupConfig:]', symObjAddr: 0x16669, symBinAddr: 0x1EFCC, symSize: 0xF }
+  - { offset: 0x7AB92, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig interceptForms]', symObjAddr: 0x16678, symBinAddr: 0x1EFDB, symSize: 0x14 }
+  - { offset: 0x7ABC9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setInterceptForms:]', symObjAddr: 0x1668C, symBinAddr: 0x1EFEF, symSize: 0xF }
+  - { offset: 0x7AC08, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig analytics]', symObjAddr: 0x1669B, symBinAddr: 0x1EFFE, symSize: 0xB }
+  - { offset: 0x7AC3D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAnalytics:]', symObjAddr: 0x166A6, symBinAddr: 0x1F009, symSize: 0x9 }
+  - { offset: 0x7AC7A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig idsite_test]', symObjAddr: 0x166AF, symBinAddr: 0x1F012, symSize: 0xD }
+  - { offset: 0x7ACAF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIdsite_test:]', symObjAddr: 0x166BC, symBinAddr: 0x1F01F, symSize: 0xD }
+  - { offset: 0x7ACEC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig idsite_prod]', symObjAddr: 0x166C9, symBinAddr: 0x1F02C, symSize: 0xD }
+  - { offset: 0x7AD21, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIdsite_prod:]', symObjAddr: 0x166D6, symBinAddr: 0x1F039, symSize: 0xD }
+  - { offset: 0x7AD5E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig backgroundLocationEnabled]', symObjAddr: 0x166E3, symBinAddr: 0x1F046, symSize: 0xB }
+  - { offset: 0x7AD93, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBackgroundLocationEnabled:]', symObjAddr: 0x166EE, symBinAddr: 0x1F051, symSize: 0x9 }
+  - { offset: 0x7ADD0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig usesForegroundLocation]', symObjAddr: 0x166F7, symBinAddr: 0x1F05A, symSize: 0xB }
+  - { offset: 0x7AE05, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUsesForegroundLocation:]', symObjAddr: 0x16702, symBinAddr: 0x1F065, symSize: 0x9 }
+  - { offset: 0x7AE42, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalEnabled]', symObjAddr: 0x1670B, symBinAddr: 0x1F06E, symSize: 0xB }
+  - { offset: 0x7AE77, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalEnabled:]', symObjAddr: 0x16716, symBinAddr: 0x1F079, symSize: 0x9 }
+  - { offset: 0x7AEB4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalAppId]', symObjAddr: 0x1671F, symBinAddr: 0x1F082, symSize: 0x14 }
+  - { offset: 0x7AEEB, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalAppId:]', symObjAddr: 0x16733, symBinAddr: 0x1F096, symSize: 0xF }
+  - { offset: 0x7AF2A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalAutoRegister]', symObjAddr: 0x16742, symBinAddr: 0x1F0A5, symSize: 0xB }
+  - { offset: 0x7AF5F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalAutoRegister:]', symObjAddr: 0x1674D, symBinAddr: 0x1F0B0, symSize: 0x9 }
+  - { offset: 0x7AF9C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalTagsJsonUrl]', symObjAddr: 0x16756, symBinAddr: 0x1F0B9, symSize: 0x14 }
+  - { offset: 0x7AFD3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalTagsJsonUrl:]', symObjAddr: 0x1676A, symBinAddr: 0x1F0CD, symSize: 0xF }
+  - { offset: 0x7B012, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalRequiresUserPrivacyConsent]', symObjAddr: 0x16779, symBinAddr: 0x1F0DC, symSize: 0xB }
+  - { offset: 0x7B047, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalRequiresUserPrivacyConsent:]', symObjAddr: 0x16784, symBinAddr: 0x1F0E7, symSize: 0x9 }
+  - { offset: 0x7B084, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalIosSoftPrompt]', symObjAddr: 0x1678D, symBinAddr: 0x1F0F0, symSize: 0xB }
+  - { offset: 0x7B0B9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalIosSoftPrompt:]', symObjAddr: 0x16798, symBinAddr: 0x1F0FB, symSize: 0x9 }
+  - { offset: 0x7B0F6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalForegroundNotificationsEnabled]', symObjAddr: 0x167A1, symBinAddr: 0x1F104, symSize: 0xB }
+  - { offset: 0x7B12B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalForegroundNotificationsEnabled:]', symObjAddr: 0x167AC, symBinAddr: 0x1F10F, symSize: 0x9 }
+  - { offset: 0x7B168, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5Enabled]', symObjAddr: 0x167B5, symBinAddr: 0x1F118, symSize: 0xB }
+  - { offset: 0x7B19D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5Enabled:]', symObjAddr: 0x167C0, symBinAddr: 0x1F123, symSize: 0x9 }
+  - { offset: 0x7B1DA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5AppId]', symObjAddr: 0x167C9, symBinAddr: 0x1F12C, symSize: 0x14 }
+  - { offset: 0x7B211, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5AppId:]', symObjAddr: 0x167DD, symBinAddr: 0x1F140, symSize: 0xF }
+  - { offset: 0x7B250, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5AutoRegister]', symObjAddr: 0x167EC, symBinAddr: 0x1F14F, symSize: 0xB }
+  - { offset: 0x7B285, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5AutoRegister:]', symObjAddr: 0x167F7, symBinAddr: 0x1F15A, symSize: 0x9 }
+  - { offset: 0x7B2C2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5TagsJsonUrl]', symObjAddr: 0x16800, symBinAddr: 0x1F163, symSize: 0x14 }
+  - { offset: 0x7B2F9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5TagsJsonUrl:]', symObjAddr: 0x16814, symBinAddr: 0x1F177, symSize: 0xF }
+  - { offset: 0x7B338, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5RequiresUserPrivacyConsent]', symObjAddr: 0x16823, symBinAddr: 0x1F186, symSize: 0xB }
+  - { offset: 0x7B36D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5RequiresUserPrivacyConsent:]', symObjAddr: 0x1682E, symBinAddr: 0x1F191, symSize: 0x9 }
+  - { offset: 0x7B3AA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5IosSoftPrompt]', symObjAddr: 0x16837, symBinAddr: 0x1F19A, symSize: 0xB }
+  - { offset: 0x7B3DF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5IosSoftPrompt:]', symObjAddr: 0x16842, symBinAddr: 0x1F1A5, symSize: 0x9 }
+  - { offset: 0x7B41C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5ForegroundNotificationsEnabled]', symObjAddr: 0x1684B, symBinAddr: 0x1F1AE, symSize: 0xB }
+  - { offset: 0x7B451, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5ForegroundNotificationsEnabled:]', symObjAddr: 0x16856, symBinAddr: 0x1F1B9, symSize: 0x9 }
+  - { offset: 0x7B48E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalV5ClearNotificationsOnLaunch]', symObjAddr: 0x1685F, symBinAddr: 0x1F1C2, symSize: 0xB }
+  - { offset: 0x7B4C3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalV5ClearNotificationsOnLaunch:]', symObjAddr: 0x1686A, symBinAddr: 0x1F1CD, symSize: 0x9 }
+  - { offset: 0x7B500, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig xtremepushEnabled]', symObjAddr: 0x16873, symBinAddr: 0x1F1D6, symSize: 0xB }
+  - { offset: 0x7B535, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setXtremepushEnabled:]', symObjAddr: 0x1687E, symBinAddr: 0x1F1E1, symSize: 0x9 }
+  - { offset: 0x7B572, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig xtremepushAppKey]', symObjAddr: 0x16887, symBinAddr: 0x1F1EA, symSize: 0x14 }
+  - { offset: 0x7B5A9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setXtremepushAppKey:]', symObjAddr: 0x1689B, symBinAddr: 0x1F1FE, symSize: 0xF }
+  - { offset: 0x7B5E8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig xtremepushAutoRegister]', symObjAddr: 0x168AA, symBinAddr: 0x1F20D, symSize: 0xB }
+  - { offset: 0x7B61D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setXtremepushAutoRegister:]', symObjAddr: 0x168B5, symBinAddr: 0x1F218, symSize: 0x9 }
+  - { offset: 0x7B65A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iterableEnabled]', symObjAddr: 0x168BE, symBinAddr: 0x1F221, symSize: 0xB }
+  - { offset: 0x7B68F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIterableEnabled:]', symObjAddr: 0x168C9, symBinAddr: 0x1F22C, symSize: 0x9 }
+  - { offset: 0x7B6CC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iterableApiKey]', symObjAddr: 0x168D2, symBinAddr: 0x1F235, symSize: 0x14 }
+  - { offset: 0x7B703, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIterableApiKey:]', symObjAddr: 0x168E6, symBinAddr: 0x1F249, symSize: 0xF }
+  - { offset: 0x7B742, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iterableDataRegion]', symObjAddr: 0x168F5, symBinAddr: 0x1F258, symSize: 0x14 }
+  - { offset: 0x7B779, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIterableDataRegion:]', symObjAddr: 0x16909, symBinAddr: 0x1F26C, symSize: 0xF }
+  - { offset: 0x7B7B8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iterableAutoRegister]', symObjAddr: 0x16918, symBinAddr: 0x1F27B, symSize: 0xB }
+  - { offset: 0x7B7ED, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIterableAutoRegister:]', symObjAddr: 0x16923, symBinAddr: 0x1F286, symSize: 0x9 }
+  - { offset: 0x7B82A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cleverPushEnabled]', symObjAddr: 0x1692C, symBinAddr: 0x1F28F, symSize: 0xB }
+  - { offset: 0x7B85F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCleverPushEnabled:]', symObjAddr: 0x16937, symBinAddr: 0x1F29A, symSize: 0x9 }
+  - { offset: 0x7B89C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cleverPushChannelId]', symObjAddr: 0x16940, symBinAddr: 0x1F2A3, symSize: 0x14 }
+  - { offset: 0x7B8D3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCleverPushChannelId:]', symObjAddr: 0x16954, symBinAddr: 0x1F2B7, symSize: 0xF }
+  - { offset: 0x7B912, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cleverPushAutoRegister]', symObjAddr: 0x16963, symBinAddr: 0x1F2C6, symSize: 0xB }
+  - { offset: 0x7B947, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCleverPushAutoRegister:]', symObjAddr: 0x1696E, symBinAddr: 0x1F2D1, symSize: 0x9 }
+  - { offset: 0x7B984, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig ibmpushEnabled]', symObjAddr: 0x16977, symBinAddr: 0x1F2DA, symSize: 0xB }
+  - { offset: 0x7B9B9, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIbmpushEnabled:]', symObjAddr: 0x16982, symBinAddr: 0x1F2E5, symSize: 0x9 }
+  - { offset: 0x7B9F6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig ibmpushConfig]', symObjAddr: 0x1698B, symBinAddr: 0x1F2EE, symSize: 0x14 }
+  - { offset: 0x7BA2D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIbmpushConfig:]', symObjAddr: 0x1699F, symBinAddr: 0x1F302, symSize: 0xF }
+  - { offset: 0x7BA6C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig orttoPushEnabled]', symObjAddr: 0x169AE, symBinAddr: 0x1F311, symSize: 0xB }
+  - { offset: 0x7BAA1, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOrttoPushEnabled:]', symObjAddr: 0x169B9, symBinAddr: 0x1F31C, symSize: 0x9 }
+  - { offset: 0x7BADE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig orttoPushAppKey]', symObjAddr: 0x169C2, symBinAddr: 0x1F325, symSize: 0x14 }
+  - { offset: 0x7BB15, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOrttoPushAppKey:]', symObjAddr: 0x169D6, symBinAddr: 0x1F339, symSize: 0xF }
+  - { offset: 0x7BB54, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig orttoPushEndpoint]', symObjAddr: 0x169E5, symBinAddr: 0x1F348, symSize: 0x14 }
+  - { offset: 0x7BB8B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOrttoPushEndpoint:]', symObjAddr: 0x169F9, symBinAddr: 0x1F35C, symSize: 0xF }
+  - { offset: 0x7BBCA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig orttoPushAutoRegister]', symObjAddr: 0x16A08, symBinAddr: 0x1F36B, symSize: 0xB }
+  - { offset: 0x7BBFF, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOrttoPushAutoRegister:]', symObjAddr: 0x16A13, symBinAddr: 0x1F376, symSize: 0x9 }
+  - { offset: 0x7BC3C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig bloomreachEnabled]', symObjAddr: 0x16A1C, symBinAddr: 0x1F37F, symSize: 0xB }
+  - { offset: 0x7BC71, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBloomreachEnabled:]', symObjAddr: 0x16A27, symBinAddr: 0x1F38A, symSize: 0x9 }
+  - { offset: 0x7BCAE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig bloomreachApiKey]', symObjAddr: 0x16A30, symBinAddr: 0x1F393, symSize: 0x14 }
+  - { offset: 0x7BCE5, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBloomreachApiKey:]', symObjAddr: 0x16A44, symBinAddr: 0x1F3A7, symSize: 0xF }
+  - { offset: 0x7BD24, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig bloomreachProjectToken]', symObjAddr: 0x16A53, symBinAddr: 0x1F3B6, symSize: 0x14 }
+  - { offset: 0x7BD5B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBloomreachProjectToken:]', symObjAddr: 0x16A67, symBinAddr: 0x1F3CA, symSize: 0xF }
+  - { offset: 0x7BD9A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig bloomreachBaseUrl]', symObjAddr: 0x16A76, symBinAddr: 0x1F3D9, symSize: 0x14 }
+  - { offset: 0x7BDD1, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBloomreachBaseUrl:]', symObjAddr: 0x16A8A, symBinAddr: 0x1F3ED, symSize: 0xF }
+  - { offset: 0x7BE10, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig bloomreachAutoRegister]', symObjAddr: 0x16A99, symBinAddr: 0x1F3FC, symSize: 0xB }
+  - { offset: 0x7BE45, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBloomreachAutoRegister:]', symObjAddr: 0x16AA4, symBinAddr: 0x1F407, symSize: 0x9 }
+  - { offset: 0x7BE82, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig facebookEnabled]', symObjAddr: 0x16AAD, symBinAddr: 0x1F410, symSize: 0xB }
+  - { offset: 0x7BEB7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFacebookEnabled:]', symObjAddr: 0x16AB8, symBinAddr: 0x1F41B, symSize: 0x9 }
+  - { offset: 0x7BEF4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig facebookAppId]', symObjAddr: 0x16AC1, symBinAddr: 0x1F424, symSize: 0x14 }
+  - { offset: 0x7BF2B, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFacebookAppId:]', symObjAddr: 0x16AD5, symBinAddr: 0x1F438, symSize: 0xF }
+  - { offset: 0x7BF6A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig facebookDisplayName]', symObjAddr: 0x16AE4, symBinAddr: 0x1F447, symSize: 0x14 }
+  - { offset: 0x7BFA1, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFacebookDisplayName:]', symObjAddr: 0x16AF8, symBinAddr: 0x1F45B, symSize: 0xF }
+  - { offset: 0x7BFE0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig facebookAutoLogging]', symObjAddr: 0x16B07, symBinAddr: 0x1F46A, symSize: 0xB }
+  - { offset: 0x7C015, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFacebookAutoLogging:]', symObjAddr: 0x16B12, symBinAddr: 0x1F475, symSize: 0x9 }
+  - { offset: 0x7C052, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig facebookLogin]', symObjAddr: 0x16B1B, symBinAddr: 0x1F47E, symSize: 0xB }
+  - { offset: 0x7C088, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFacebookLogin:]', symObjAddr: 0x16B26, symBinAddr: 0x1F489, symSize: 0x9 }
+  - { offset: 0x7C0C6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig facebookClientToken]', symObjAddr: 0x16B2F, symBinAddr: 0x1F492, symSize: 0x14 }
+  - { offset: 0x7C0FE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFacebookClientToken:]', symObjAddr: 0x16B43, symBinAddr: 0x1F4A6, symSize: 0xF }
+  - { offset: 0x7C13E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig googleSignInEnabled]', symObjAddr: 0x16B52, symBinAddr: 0x1F4B5, symSize: 0xB }
+  - { offset: 0x7C174, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGoogleSignInEnabled:]', symObjAddr: 0x16B5D, symBinAddr: 0x1F4C0, symSize: 0x9 }
+  - { offset: 0x7C1B2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig googleClientID]', symObjAddr: 0x16B66, symBinAddr: 0x1F4C9, symSize: 0x14 }
+  - { offset: 0x7C1EA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGoogleClientID:]', symObjAddr: 0x16B7A, symBinAddr: 0x1F4DD, symSize: 0xF }
+  - { offset: 0x7C22A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig googleUrlScheme]', symObjAddr: 0x16B89, symBinAddr: 0x1F4EC, symSize: 0x14 }
+  - { offset: 0x7C262, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGoogleUrlScheme:]', symObjAddr: 0x16B9D, symBinAddr: 0x1F500, symSize: 0xF }
+  - { offset: 0x7C2A2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appleSignInEnabled]', symObjAddr: 0x16BAC, symBinAddr: 0x1F50F, symSize: 0xB }
+  - { offset: 0x7C2D8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppleSignInEnabled:]', symObjAddr: 0x16BB7, symBinAddr: 0x1F51A, symSize: 0x9 }
+  - { offset: 0x7C316, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig adjustEnabled]', symObjAddr: 0x16BC0, symBinAddr: 0x1F523, symSize: 0xB }
+  - { offset: 0x7C34C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdjustEnabled:]', symObjAddr: 0x16BCB, symBinAddr: 0x1F52E, symSize: 0x9 }
+  - { offset: 0x7C38A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig adjustAppToken]', symObjAddr: 0x16BD4, symBinAddr: 0x1F537, symSize: 0x14 }
+  - { offset: 0x7C3C2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdjustAppToken:]', symObjAddr: 0x16BE8, symBinAddr: 0x1F54B, symSize: 0xF }
+  - { offset: 0x7C402, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig adjustEnvironment]', symObjAddr: 0x16BF7, symBinAddr: 0x1F55A, symSize: 0x14 }
+  - { offset: 0x7C43A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdjustEnvironment:]', symObjAddr: 0x16C0B, symBinAddr: 0x1F56E, symSize: 0xF }
+  - { offset: 0x7C47A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig adjustAutoInit]', symObjAddr: 0x16C1A, symBinAddr: 0x1F57D, symSize: 0xB }
+  - { offset: 0x7C4B0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdjustAutoInit:]', symObjAddr: 0x16C25, symBinAddr: 0x1F588, symSize: 0x9 }
+  - { offset: 0x7C4EE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig adjustEnableSKAN]', symObjAddr: 0x16C2E, symBinAddr: 0x1F591, symSize: 0xB }
+  - { offset: 0x7C524, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdjustEnableSKAN:]', symObjAddr: 0x16C39, symBinAddr: 0x1F59C, symSize: 0x9 }
+  - { offset: 0x7C562, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig checkIdentityUrlRegexes]', symObjAddr: 0x16C42, symBinAddr: 0x1F5A5, symSize: 0x14 }
+  - { offset: 0x7C59A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCheckIdentityUrlRegexes:]', symObjAddr: 0x16C56, symBinAddr: 0x1F5B9, symSize: 0xF }
+  - { offset: 0x7C5DA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig identityEndpointUrl]', symObjAddr: 0x16C65, symBinAddr: 0x1F5C8, symSize: 0x14 }
+  - { offset: 0x7C612, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIdentityEndpointUrl:]', symObjAddr: 0x16C79, symBinAddr: 0x1F5DC, symSize: 0xF }
+  - { offset: 0x7C652, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig registrationEndpoints]', symObjAddr: 0x16C88, symBinAddr: 0x1F5EB, symSize: 0x14 }
+  - { offset: 0x7C68A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setRegistrationEndpoints:]', symObjAddr: 0x16C9C, symBinAddr: 0x1F5FF, symSize: 0xF }
+  - { offset: 0x7C6CA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig authAllowedUrls]', symObjAddr: 0x16CAB, symBinAddr: 0x1F60E, symSize: 0x14 }
+  - { offset: 0x7C702, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAuthAllowedUrls:]', symObjAddr: 0x16CBF, symBinAddr: 0x1F622, symSize: 0xF }
+  - { offset: 0x7C742, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig auth0Enabled]', symObjAddr: 0x16CCE, symBinAddr: 0x1F631, symSize: 0xB }
+  - { offset: 0x7C778, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAuth0Enabled:]', symObjAddr: 0x16CD9, symBinAddr: 0x1F63C, symSize: 0x9 }
+  - { offset: 0x7C7B6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig auth0ClientId]', symObjAddr: 0x16CE2, symBinAddr: 0x1F645, symSize: 0x14 }
+  - { offset: 0x7C7EE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAuth0ClientId:]', symObjAddr: 0x16CF6, symBinAddr: 0x1F659, symSize: 0xF }
+  - { offset: 0x7C82E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig auth0Domain]', symObjAddr: 0x16D05, symBinAddr: 0x1F668, symSize: 0x14 }
+  - { offset: 0x7C866, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAuth0Domain:]', symObjAddr: 0x16D19, symBinAddr: 0x1F67C, symSize: 0xF }
+  - { offset: 0x7C8A6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig auth0Audience]', symObjAddr: 0x16D28, symBinAddr: 0x1F68B, symSize: 0x14 }
+  - { offset: 0x7C8DE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAuth0Audience:]', symObjAddr: 0x16D3C, symBinAddr: 0x1F69F, symSize: 0xF }
+  - { offset: 0x7C91E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig intentEdgeEnabled]', symObjAddr: 0x16D4B, symBinAddr: 0x1F6AE, symSize: 0xB }
+  - { offset: 0x7C954, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIntentEdgeEnabled:]', symObjAddr: 0x16D56, symBinAddr: 0x1F6B9, symSize: 0x9 }
+  - { offset: 0x7C992, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig intentEdgeAudienceAnalyticsEnabled]', symObjAddr: 0x16D5F, symBinAddr: 0x1F6C2, symSize: 0xB }
+  - { offset: 0x7C9C8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIntentEdgeAudienceAnalyticsEnabled:]', symObjAddr: 0x16D6A, symBinAddr: 0x1F6CD, symSize: 0x9 }
+  - { offset: 0x7CA06, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig intentEdgeCrashReportsEnabled]', symObjAddr: 0x16D73, symBinAddr: 0x1F6D6, symSize: 0xB }
+  - { offset: 0x7CA3C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIntentEdgeCrashReportsEnabled:]', symObjAddr: 0x16D7E, symBinAddr: 0x1F6E1, symSize: 0x9 }
+  - { offset: 0x7CA7A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig intentEdgeDebugLoggingEnabled]', symObjAddr: 0x16D87, symBinAddr: 0x1F6EA, symSize: 0xB }
+  - { offset: 0x7CAB0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIntentEdgeDebugLoggingEnabled:]', symObjAddr: 0x16D92, symBinAddr: 0x1F6F5, symSize: 0x9 }
+  - { offset: 0x7CAEE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iapEnabled]', symObjAddr: 0x16D9B, symBinAddr: 0x1F6FE, symSize: 0xB }
+  - { offset: 0x7CB24, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIapEnabled:]', symObjAddr: 0x16DA6, symBinAddr: 0x1F709, symSize: 0x9 }
+  - { offset: 0x7CB62, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iapProductsUrl]', symObjAddr: 0x16DAF, symBinAddr: 0x1F712, symSize: 0x14 }
+  - { offset: 0x7CB9A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIapProductsUrl:]', symObjAddr: 0x16DC3, symBinAddr: 0x1F726, symSize: 0xF }
+  - { offset: 0x7CBDA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig iapPostUrl]', symObjAddr: 0x16DD2, symBinAddr: 0x1F735, symSize: 0x14 }
+  - { offset: 0x7CC12, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIapPostUrl:]', symObjAddr: 0x16DE6, symBinAddr: 0x1F749, symSize: 0xF }
+  - { offset: 0x7CC52, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig saferpayEnabled]', symObjAddr: 0x16DF5, symBinAddr: 0x1F758, symSize: 0xB }
+  - { offset: 0x7CC88, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSaferpayEnabled:]', symObjAddr: 0x16E00, symBinAddr: 0x1F763, symSize: 0x9 }
+  - { offset: 0x7CCC6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig revenueCatEnabled]', symObjAddr: 0x16E09, symBinAddr: 0x1F76C, symSize: 0xB }
+  - { offset: 0x7CCFC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setRevenueCatEnabled:]', symObjAddr: 0x16E14, symBinAddr: 0x1F777, symSize: 0x9 }
+  - { offset: 0x7CD3A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig admobEnabled]', symObjAddr: 0x16E1D, symBinAddr: 0x1F780, symSize: 0xB }
+  - { offset: 0x7CD70, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdmobEnabled:]', symObjAddr: 0x16E28, symBinAddr: 0x1F78B, symSize: 0x9 }
+  - { offset: 0x7CDAE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig admobApplicationId]', symObjAddr: 0x16E31, symBinAddr: 0x1F794, symSize: 0x14 }
+  - { offset: 0x7CDE6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdmobApplicationId:]', symObjAddr: 0x16E45, symBinAddr: 0x1F7A8, symSize: 0xF }
+  - { offset: 0x7CE26, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig admobBannerAdUnitId]', symObjAddr: 0x16E54, symBinAddr: 0x1F7B7, symSize: 0x14 }
+  - { offset: 0x7CE5E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdmobBannerAdUnitId:]', symObjAddr: 0x16E68, symBinAddr: 0x1F7CB, symSize: 0xF }
+  - { offset: 0x7CE9E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig admobInterstitialAdUnitId]', symObjAddr: 0x16E77, symBinAddr: 0x1F7DA, symSize: 0x14 }
+  - { offset: 0x7CED6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdmobInterstitialAdUnitId:]', symObjAddr: 0x16E8B, symBinAddr: 0x1F7EE, symSize: 0xF }
+  - { offset: 0x7CF16, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig admobShowBanner]', symObjAddr: 0x16E9A, symBinAddr: 0x1F7FD, symSize: 0xB }
+  - { offset: 0x7CF4C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdmobShowBanner:]', symObjAddr: 0x16EA5, symBinAddr: 0x1F808, symSize: 0x9 }
+  - { offset: 0x7CF8A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig admobAutoConsent]', symObjAddr: 0x16EAE, symBinAddr: 0x1F811, symSize: 0xB }
+  - { offset: 0x7CFC0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAdmobAutoConsent:]', symObjAddr: 0x16EB9, symBinAddr: 0x1F81C, symSize: 0x9 }
+  - { offset: 0x7CFFE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cardIOEnabled]', symObjAddr: 0x16EC2, symBinAddr: 0x1F825, symSize: 0xB }
+  - { offset: 0x7D034, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCardIOEnabled:]', symObjAddr: 0x16ECD, symBinAddr: 0x1F830, symSize: 0x9 }
+  - { offset: 0x7D072, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig scanditEnabled]', symObjAddr: 0x16ED6, symBinAddr: 0x1F839, symSize: 0xB }
+  - { offset: 0x7D0A8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setScanditEnabled:]', symObjAddr: 0x16EE1, symBinAddr: 0x1F844, symSize: 0x9 }
+  - { offset: 0x7D0E6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig scanditLicenseKey]', symObjAddr: 0x16EEA, symBinAddr: 0x1F84D, symSize: 0x14 }
+  - { offset: 0x7D11E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setScanditLicenseKey:]', symObjAddr: 0x16EFE, symBinAddr: 0x1F861, symSize: 0xF }
+  - { offset: 0x7D15E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig snapchatShareEnabled]', symObjAddr: 0x16F0D, symBinAddr: 0x1F870, symSize: 0xB }
+  - { offset: 0x7D194, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSnapchatShareEnabled:]', symObjAddr: 0x16F18, symBinAddr: 0x1F87B, symSize: 0x9 }
+  - { offset: 0x7D1D2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig snapchatClientId]', symObjAddr: 0x16F21, symBinAddr: 0x1F884, symSize: 0x14 }
+  - { offset: 0x7D20A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSnapchatClientId:]', symObjAddr: 0x16F35, symBinAddr: 0x1F898, symSize: 0xF }
+  - { offset: 0x7D24A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig instagramShareEnabled]', symObjAddr: 0x16F44, symBinAddr: 0x1F8A7, symSize: 0xB }
+  - { offset: 0x7D280, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setInstagramShareEnabled:]', symObjAddr: 0x16F4F, symBinAddr: 0x1F8B2, symSize: 0x9 }
+  - { offset: 0x7D2BE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig shareEnabled]', symObjAddr: 0x16F58, symBinAddr: 0x1F8BB, symSize: 0xB }
+  - { offset: 0x7D2F4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setShareEnabled:]', symObjAddr: 0x16F63, symBinAddr: 0x1F8C6, symSize: 0x9 }
+  - { offset: 0x7D332, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig nfcEnabled]', symObjAddr: 0x16F6C, symBinAddr: 0x1F8CF, symSize: 0xB }
+  - { offset: 0x7D368, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNfcEnabled:]', symObjAddr: 0x16F77, symBinAddr: 0x1F8DA, symSize: 0x9 }
+  - { offset: 0x7D3A6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig masterLockEnabled]', symObjAddr: 0x16F80, symBinAddr: 0x1F8E3, symSize: 0xB }
+  - { offset: 0x7D3DC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMasterLockEnabled:]', symObjAddr: 0x16F8B, symBinAddr: 0x1F8EE, symSize: 0x9 }
+  - { offset: 0x7D41A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig growEnabled]', symObjAddr: 0x16F94, symBinAddr: 0x1F8F7, symSize: 0xB }
+  - { offset: 0x7D450, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGrowEnabled:]', symObjAddr: 0x16F9F, symBinAddr: 0x1F902, symSize: 0x9 }
+  - { offset: 0x7D48E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig growApiKey]', symObjAddr: 0x16FA8, symBinAddr: 0x1F90B, symSize: 0x14 }
+  - { offset: 0x7D4C6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGrowApiKey:]', symObjAddr: 0x16FBC, symBinAddr: 0x1F91F, symSize: 0xF }
+  - { offset: 0x7D506, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig growAnalyticsEnabled]', symObjAddr: 0x16FCB, symBinAddr: 0x1F92E, symSize: 0xB }
+  - { offset: 0x7D53C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGrowAnalyticsEnabled:]', symObjAddr: 0x16FD6, symBinAddr: 0x1F939, symSize: 0x9 }
+  - { offset: 0x7D57A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig growLoggingEnabled]', symObjAddr: 0x16FDF, symBinAddr: 0x1F942, symSize: 0xB }
+  - { offset: 0x7D5B0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGrowLoggingEnabled:]', symObjAddr: 0x16FEA, symBinAddr: 0x1F94D, symSize: 0x9 }
+  - { offset: 0x7D5EE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig growAssociatedDomains]', symObjAddr: 0x16FF3, symBinAddr: 0x1F956, symSize: 0x14 }
+  - { offset: 0x7D626, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGrowAssociatedDomains:]', symObjAddr: 0x17007, symBinAddr: 0x1F96A, symSize: 0xF }
+  - { offset: 0x7D666, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig growEnvironment]', symObjAddr: 0x17016, symBinAddr: 0x1F979, symSize: 0x14 }
+  - { offset: 0x7D69E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setGrowEnvironment:]', symObjAddr: 0x1702A, symBinAddr: 0x1F98D, symSize: 0xF }
+  - { offset: 0x7D6DE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig couplesEnabled]', symObjAddr: 0x17039, symBinAddr: 0x1F99C, symSize: 0xB }
+  - { offset: 0x7D714, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCouplesEnabled:]', symObjAddr: 0x17044, symBinAddr: 0x1F9A7, symSize: 0x9 }
+  - { offset: 0x7D752, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig couplesLicenseKey]', symObjAddr: 0x1704D, symBinAddr: 0x1F9B0, symSize: 0x14 }
+  - { offset: 0x7D78A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCouplesLicenseKey:]', symObjAddr: 0x17061, symBinAddr: 0x1F9C4, symSize: 0xF }
+  - { offset: 0x7D7CA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig episerverEnabled]', symObjAddr: 0x17070, symBinAddr: 0x1F9D3, symSize: 0xB }
+  - { offset: 0x7D800, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setEpiserverEnabled:]', symObjAddr: 0x1707B, symBinAddr: 0x1F9DE, symSize: 0x9 }
+  - { offset: 0x7D83E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig episerverAuthToken]', symObjAddr: 0x17084, symBinAddr: 0x1F9E7, symSize: 0x14 }
+  - { offset: 0x7D876, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setEpiserverAuthToken:]', symObjAddr: 0x17098, symBinAddr: 0x1F9FB, symSize: 0xF }
+  - { offset: 0x7D8B6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig rootDetectEnabled]', symObjAddr: 0x170A7, symBinAddr: 0x1FA0A, symSize: 0xB }
+  - { offset: 0x7D8EC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setRootDetectEnabled:]', symObjAddr: 0x170B2, symBinAddr: 0x1FA15, symSize: 0x9 }
+  - { offset: 0x7D92A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig healthBridgeEnabled]', symObjAddr: 0x170BB, symBinAddr: 0x1FA1E, symSize: 0xB }
+  - { offset: 0x7D960, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setHealthBridgeEnabled:]', symObjAddr: 0x170C6, symBinAddr: 0x1FA29, symSize: 0x9 }
+  - { offset: 0x7D99E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig alarmsEnabled]', symObjAddr: 0x170CF, symBinAddr: 0x1FA32, symSize: 0xB }
+  - { offset: 0x7D9D4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAlarmsEnabled:]', symObjAddr: 0x170DA, symBinAddr: 0x1FA3D, symSize: 0x9 }
+  - { offset: 0x7DA12, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig twilioEnabled]', symObjAddr: 0x170E3, symBinAddr: 0x1FA46, symSize: 0xB }
+  - { offset: 0x7DA48, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTwilioEnabled:]', symObjAddr: 0x170EE, symBinAddr: 0x1FA51, symSize: 0x9 }
+  - { offset: 0x7DA86, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig zoomEnabled]', symObjAddr: 0x170F7, symBinAddr: 0x1FA5A, symSize: 0xB }
+  - { offset: 0x7DABC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setZoomEnabled:]', symObjAddr: 0x17102, symBinAddr: 0x1FA65, symSize: 0x9 }
+  - { offset: 0x7DAFA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig calendarEnabled]', symObjAddr: 0x1710B, symBinAddr: 0x1FA6E, symSize: 0xB }
+  - { offset: 0x7DB30, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCalendarEnabled:]', symObjAddr: 0x17116, symBinAddr: 0x1FA79, symSize: 0x9 }
+  - { offset: 0x7DB6E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig beaconEnabled]', symObjAddr: 0x1711F, symBinAddr: 0x1FA82, symSize: 0xB }
+  - { offset: 0x7DBA4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBeaconEnabled:]', symObjAddr: 0x1712A, symBinAddr: 0x1FA8D, symSize: 0x9 }
+  - { offset: 0x7DBE2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig beaconsJsonUrl]', symObjAddr: 0x17133, symBinAddr: 0x1FA96, symSize: 0x14 }
+  - { offset: 0x7DC1A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBeaconsJsonUrl:]', symObjAddr: 0x17147, symBinAddr: 0x1FAAA, symSize: 0xF }
+  - { offset: 0x7DC5A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig beaconsUpdateFrequency]', symObjAddr: 0x17156, symBinAddr: 0x1FAB9, symSize: 0x14 }
+  - { offset: 0x7DC92, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBeaconsUpdateFrequency:]', symObjAddr: 0x1716A, symBinAddr: 0x1FACD, symSize: 0xF }
+  - { offset: 0x7DCD2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig salesforceMobilepushEnabled]', symObjAddr: 0x17179, symBinAddr: 0x1FADC, symSize: 0xB }
+  - { offset: 0x7DD08, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSalesforceMobilepushEnabled:]', symObjAddr: 0x17184, symBinAddr: 0x1FAE7, symSize: 0x9 }
+  - { offset: 0x7DD46, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig salesforceRequiresUserPrivacyConsent]', symObjAddr: 0x1718D, symBinAddr: 0x1FAF0, symSize: 0xB }
+  - { offset: 0x7DD7C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSalesforceRequiresUserPrivacyConsent:]', symObjAddr: 0x17198, symBinAddr: 0x1FAFB, symSize: 0x9 }
+  - { offset: 0x7DDBA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig salesforceAppID]', symObjAddr: 0x171A1, symBinAddr: 0x1FB04, symSize: 0x14 }
+  - { offset: 0x7DDF2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSalesforceAppID:]', symObjAddr: 0x171B5, symBinAddr: 0x1FB18, symSize: 0xF }
+  - { offset: 0x7DE32, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig salesforceAccessToken]', symObjAddr: 0x171C4, symBinAddr: 0x1FB27, symSize: 0x14 }
+  - { offset: 0x7DE6A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSalesforceAccessToken:]', symObjAddr: 0x171D8, symBinAddr: 0x1FB3B, symSize: 0xF }
+  - { offset: 0x7DEAA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig salesforceAppEndpoint]', symObjAddr: 0x171E7, symBinAddr: 0x1FB4A, symSize: 0x14 }
+  - { offset: 0x7DEE2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSalesforceAppEndpoint:]', symObjAddr: 0x171FB, symBinAddr: 0x1FB5E, symSize: 0xF }
+  - { offset: 0x7DF22, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig salesforceMID]', symObjAddr: 0x1720A, symBinAddr: 0x1FB6D, symSize: 0x14 }
+  - { offset: 0x7DF5A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSalesforceMID:]', symObjAddr: 0x1721E, symBinAddr: 0x1FB81, symSize: 0xF }
+  - { offset: 0x7DF9A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig salesforceDelayRegistrationUntilContactKeyIsSet]', symObjAddr: 0x1722D, symBinAddr: 0x1FB90, symSize: 0xB }
+  - { offset: 0x7DFD0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSalesforceDelayRegistrationUntilContactKeyIsSet:]', symObjAddr: 0x17238, symBinAddr: 0x1FB9B, symSize: 0x9 }
+  - { offset: 0x7E00E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig kalturaEnabled]', symObjAddr: 0x17241, symBinAddr: 0x1FBA4, symSize: 0xB }
+  - { offset: 0x7E044, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setKalturaEnabled:]', symObjAddr: 0x1724C, symBinAddr: 0x1FBAF, symSize: 0x9 }
+  - { offset: 0x7E082, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig kalturaPartnerId]', symObjAddr: 0x17255, symBinAddr: 0x1FBB8, symSize: 0x14 }
+  - { offset: 0x7E0BA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setKalturaPartnerId:]', symObjAddr: 0x17269, symBinAddr: 0x1FBCC, symSize: 0xF }
+  - { offset: 0x7E0FA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig kalturaCastReceiverAppId]', symObjAddr: 0x17278, symBinAddr: 0x1FBDB, symSize: 0x14 }
+  - { offset: 0x7E132, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setKalturaCastReceiverAppId:]', symObjAddr: 0x1728C, symBinAddr: 0x1FBEF, symSize: 0xF }
+  - { offset: 0x7E172, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig kalturaServerUrl]', symObjAddr: 0x1729B, symBinAddr: 0x1FBFE, symSize: 0x14 }
+  - { offset: 0x7E1AA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setKalturaServerUrl:]', symObjAddr: 0x172AF, symBinAddr: 0x1FC12, symSize: 0xF }
+  - { offset: 0x7E1EA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cordialEnabled]', symObjAddr: 0x172BE, symBinAddr: 0x1FC21, symSize: 0xB }
+  - { offset: 0x7E220, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCordialEnabled:]', symObjAddr: 0x172C9, symBinAddr: 0x1FC2C, symSize: 0x9 }
+  - { offset: 0x7E25E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cordialAccountKey]', symObjAddr: 0x172D2, symBinAddr: 0x1FC35, symSize: 0x14 }
+  - { offset: 0x7E296, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCordialAccountKey:]', symObjAddr: 0x172E6, symBinAddr: 0x1FC49, symSize: 0xF }
+  - { offset: 0x7E2D6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cordialChannelKey]', symObjAddr: 0x172F5, symBinAddr: 0x1FC58, symSize: 0x14 }
+  - { offset: 0x7E30E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCordialChannelKey:]', symObjAddr: 0x17309, symBinAddr: 0x1FC6C, symSize: 0xF }
+  - { offset: 0x7E34E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cordialPushNotificationsEnabled]', symObjAddr: 0x17318, symBinAddr: 0x1FC7B, symSize: 0xB }
+  - { offset: 0x7E384, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCordialPushNotificationsEnabled:]', symObjAddr: 0x17323, symBinAddr: 0x1FC86, symSize: 0x9 }
+  - { offset: 0x7E3C2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig cordialPushAutoRegister]', symObjAddr: 0x1732C, symBinAddr: 0x1FC8F, symSize: 0xB }
+  - { offset: 0x7E3F8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCordialPushAutoRegister:]', symObjAddr: 0x17337, symBinAddr: 0x1FC9A, symSize: 0x9 }
+  - { offset: 0x7E436, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appsflyerEnabled]', symObjAddr: 0x17340, symBinAddr: 0x1FCA3, symSize: 0xB }
+  - { offset: 0x7E46C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppsflyerEnabled:]', symObjAddr: 0x1734B, symBinAddr: 0x1FCAE, symSize: 0x9 }
+  - { offset: 0x7E4AA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appsflyerDevKey]', symObjAddr: 0x17354, symBinAddr: 0x1FCB7, symSize: 0x14 }
+  - { offset: 0x7E4E2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppsflyerDevKey:]', symObjAddr: 0x17368, symBinAddr: 0x1FCCB, symSize: 0xF }
+  - { offset: 0x7E522, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appsflyerAppleId]', symObjAddr: 0x17377, symBinAddr: 0x1FCDA, symSize: 0x14 }
+  - { offset: 0x7E55A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppsflyerAppleId:]', symObjAddr: 0x1738B, symBinAddr: 0x1FCEE, symSize: 0xF }
+  - { offset: 0x7E59A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appsflyerAttWaitDelay]', symObjAddr: 0x1739A, symBinAddr: 0x1FCFD, symSize: 0x14 }
+  - { offset: 0x7E5D2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppsflyerAttWaitDelay:]', symObjAddr: 0x173AE, symBinAddr: 0x1FD11, symSize: 0xF }
+  - { offset: 0x7E612, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig localSettingsEnabled]', symObjAddr: 0x173BD, symBinAddr: 0x1FD20, symSize: 0xB }
+  - { offset: 0x7E648, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLocalSettingsEnabled:]', symObjAddr: 0x173C8, symBinAddr: 0x1FD2B, symSize: 0x9 }
+  - { offset: 0x7E686, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig keychainSwiftEnabled]', symObjAddr: 0x173D1, symBinAddr: 0x1FD34, symSize: 0xB }
+  - { offset: 0x7E6BC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setKeychainSwiftEnabled:]', symObjAddr: 0x173DC, symBinAddr: 0x1FD3F, symSize: 0x9 }
+  - { offset: 0x7E6FA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig webScreenshotEnabled]', symObjAddr: 0x173E5, symBinAddr: 0x1FD48, symSize: 0xB }
+  - { offset: 0x7E730, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setWebScreenshotEnabled:]', symObjAddr: 0x173F0, symBinAddr: 0x1FD53, symSize: 0x9 }
+  - { offset: 0x7E76E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig firebaseAnalyticsEnabled]', symObjAddr: 0x173F9, symBinAddr: 0x1FD5C, symSize: 0xB }
+  - { offset: 0x7E7A4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFirebaseAnalyticsEnabled:]', symObjAddr: 0x17404, symBinAddr: 0x1FD67, symSize: 0x9 }
+  - { offset: 0x7E7E2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig firebaseCrashlyticsEnabled]', symObjAddr: 0x1740D, symBinAddr: 0x1FD70, symSize: 0xB }
+  - { offset: 0x7E818, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFirebaseCrashlyticsEnabled:]', symObjAddr: 0x17418, symBinAddr: 0x1FD7B, symSize: 0x9 }
+  - { offset: 0x7E856, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig firebaseCrashlyticsWebviewErrorsEnabled]', symObjAddr: 0x17421, symBinAddr: 0x1FD84, symSize: 0xB }
+  - { offset: 0x7E88C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFirebaseCrashlyticsWebviewErrorsEnabled:]', symObjAddr: 0x1742C, symBinAddr: 0x1FD8F, symSize: 0x9 }
+  - { offset: 0x7E8CA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig firebaseCrashlyticsRequestOptIn]', symObjAddr: 0x17435, symBinAddr: 0x1FD98, symSize: 0xB }
+  - { offset: 0x7E900, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setFirebaseCrashlyticsRequestOptIn:]', symObjAddr: 0x17440, symBinAddr: 0x1FDA3, symSize: 0x9 }
+  - { offset: 0x7E93E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig barcodeScannerEnabled]', symObjAddr: 0x17449, symBinAddr: 0x1FDAC, symSize: 0xB }
+  - { offset: 0x7E974, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBarcodeScannerEnabled:]', symObjAddr: 0x17454, symBinAddr: 0x1FDB7, symSize: 0x9 }
+  - { offset: 0x7E9B2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig barcodeScannerPrompt]', symObjAddr: 0x1745D, symBinAddr: 0x1FDC0, symSize: 0x14 }
+  - { offset: 0x7E9EA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBarcodeScannerPrompt:]', symObjAddr: 0x17471, symBinAddr: 0x1FDD4, symSize: 0xF }
+  - { offset: 0x7EA2A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appReviewEnabled]', symObjAddr: 0x17480, symBinAddr: 0x1FDE3, symSize: 0xB }
+  - { offset: 0x7EA60, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppReviewEnabled:]', symObjAddr: 0x1748B, symBinAddr: 0x1FDEE, symSize: 0x9 }
+  - { offset: 0x7EA9E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appReviewAppStoreId]', symObjAddr: 0x17494, symBinAddr: 0x1FDF7, symSize: 0x14 }
+  - { offset: 0x7EAD6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppReviewAppStoreId:]', symObjAddr: 0x174A8, symBinAddr: 0x1FE0B, symSize: 0xF }
+  - { offset: 0x7EB16, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig plaidEnabled]', symObjAddr: 0x174B7, symBinAddr: 0x1FE1A, symSize: 0xE }
+  - { offset: 0x7EB4C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setPlaidEnabled:]', symObjAddr: 0x174C5, symBinAddr: 0x1FE28, symSize: 0xC }
+  - { offset: 0x7EB8A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig readerModalEnabled]', symObjAddr: 0x174D1, symBinAddr: 0x1FE34, symSize: 0xE }
+  - { offset: 0x7EBC0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setReaderModalEnabled:]', symObjAddr: 0x174DF, symBinAddr: 0x1FE42, symSize: 0xC }
+  - { offset: 0x7EBFE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig readerModalUrl]', symObjAddr: 0x174EB, symBinAddr: 0x1FE4E, symSize: 0x14 }
+  - { offset: 0x7EC36, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setReaderModalUrl:]', symObjAddr: 0x174FF, symBinAddr: 0x1FE62, symSize: 0xF }
+  - { offset: 0x7EC76, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sendbirdEnabled]', symObjAddr: 0x1750E, symBinAddr: 0x1FE71, symSize: 0xE }
+  - { offset: 0x7ECAC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSendbirdEnabled:]', symObjAddr: 0x1751C, symBinAddr: 0x1FE7F, symSize: 0xC }
+  - { offset: 0x7ECEA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sendbirdAppId]', symObjAddr: 0x17528, symBinAddr: 0x1FE8B, symSize: 0x14 }
+  - { offset: 0x7ED22, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSendbirdAppId:]', symObjAddr: 0x1753C, symBinAddr: 0x1FE9F, symSize: 0xF }
+  - { offset: 0x7ED62, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sendbirdAutoRegister]', symObjAddr: 0x1754B, symBinAddr: 0x1FEAE, symSize: 0xE }
+  - { offset: 0x7ED98, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSendbirdAutoRegister:]', symObjAddr: 0x17559, symBinAddr: 0x1FEBC, symSize: 0xC }
+  - { offset: 0x7EDD6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig brazeEnabled]', symObjAddr: 0x17565, symBinAddr: 0x1FEC8, symSize: 0xE }
+  - { offset: 0x7EE0C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBrazeEnabled:]', symObjAddr: 0x17573, symBinAddr: 0x1FED6, symSize: 0xC }
+  - { offset: 0x7EE4A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig brazeApiKey]', symObjAddr: 0x1757F, symBinAddr: 0x1FEE2, symSize: 0x14 }
+  - { offset: 0x7EE82, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBrazeApiKey:]', symObjAddr: 0x17593, symBinAddr: 0x1FEF6, symSize: 0xF }
+  - { offset: 0x7EEC2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig brazeEndpointKey]', symObjAddr: 0x175A2, symBinAddr: 0x1FF05, symSize: 0x14 }
+  - { offset: 0x7EEFA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBrazeEndpointKey:]', symObjAddr: 0x175B6, symBinAddr: 0x1FF19, symSize: 0xF }
+  - { offset: 0x7EF3A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig brazeAutoRegister]', symObjAddr: 0x175C5, symBinAddr: 0x1FF28, symSize: 0xE }
+  - { offset: 0x7EF70, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setBrazeAutoRegister:]', symObjAddr: 0x175D3, symBinAddr: 0x1FF36, symSize: 0xC }
+  - { offset: 0x7EFAE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig msdynamicsEnabled]', symObjAddr: 0x175DF, symBinAddr: 0x1FF42, symSize: 0xE }
+  - { offset: 0x7EFE4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMsdynamicsEnabled:]', symObjAddr: 0x175ED, symBinAddr: 0x1FF50, symSize: 0xC }
+  - { offset: 0x7F022, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig msdynamicsAppId]', symObjAddr: 0x175F9, symBinAddr: 0x1FF5C, symSize: 0x14 }
+  - { offset: 0x7F05A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMsdynamicsAppId:]', symObjAddr: 0x1760D, symBinAddr: 0x1FF70, symSize: 0xF }
+  - { offset: 0x7F09A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig msdynamicsOrganizationId]', symObjAddr: 0x1761C, symBinAddr: 0x1FF7F, symSize: 0x14 }
+  - { offset: 0x7F0D2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMsdynamicsOrganizationId:]', symObjAddr: 0x17630, symBinAddr: 0x1FF93, symSize: 0xF }
+  - { offset: 0x7F112, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig msdynamicsPublicEndpoint]', symObjAddr: 0x1763F, symBinAddr: 0x1FFA2, symSize: 0x14 }
+  - { offset: 0x7F14A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMsdynamicsPublicEndpoint:]', symObjAddr: 0x17653, symBinAddr: 0x1FFB6, symSize: 0xF }
+  - { offset: 0x7F18A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig msdynamicsApiKey]', symObjAddr: 0x17662, symBinAddr: 0x1FFC5, symSize: 0x14 }
+  - { offset: 0x7F1C2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMsdynamicsApiKey:]', symObjAddr: 0x17676, symBinAddr: 0x1FFD9, symSize: 0xF }
+  - { offset: 0x7F202, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig moengageEnabled]', symObjAddr: 0x17685, symBinAddr: 0x1FFE8, symSize: 0xE }
+  - { offset: 0x7F238, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMoengageEnabled:]', symObjAddr: 0x17693, symBinAddr: 0x1FFF6, symSize: 0xC }
+  - { offset: 0x7F276, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig moengageAppId]', symObjAddr: 0x1769F, symBinAddr: 0x20002, symSize: 0x14 }
+  - { offset: 0x7F2AE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMoengageAppId:]', symObjAddr: 0x176B3, symBinAddr: 0x20016, symSize: 0xF }
+  - { offset: 0x7F2EE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig moengageDataCenter]', symObjAddr: 0x176C2, symBinAddr: 0x20025, symSize: 0x14 }
+  - { offset: 0x7F326, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMoengageDataCenter:]', symObjAddr: 0x176D6, symBinAddr: 0x20039, symSize: 0xF }
+  - { offset: 0x7F366, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig moengageAutoRegister]', symObjAddr: 0x176E5, symBinAddr: 0x20048, symSize: 0xE }
+  - { offset: 0x7F39C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMoengageAutoRegister:]', symObjAddr: 0x176F3, symBinAddr: 0x20056, symSize: 0xC }
+  - { offset: 0x7F3DA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig intercomEnabled]', symObjAddr: 0x176FF, symBinAddr: 0x20062, symSize: 0xE }
+  - { offset: 0x7F410, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIntercomEnabled:]', symObjAddr: 0x1770D, symBinAddr: 0x20070, symSize: 0xC }
+  - { offset: 0x7F44E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig intercomApiKey]', symObjAddr: 0x17719, symBinAddr: 0x2007C, symSize: 0x14 }
+  - { offset: 0x7F486, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIntercomApiKey:]', symObjAddr: 0x1772D, symBinAddr: 0x20090, symSize: 0xF }
+  - { offset: 0x7F4C6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig intercomAppId]', symObjAddr: 0x1773C, symBinAddr: 0x2009F, symSize: 0x14 }
+  - { offset: 0x7F4FE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIntercomAppId:]', symObjAddr: 0x17750, symBinAddr: 0x200B3, symSize: 0xF }
+  - { offset: 0x7F53E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig moxoEnabled]', symObjAddr: 0x1775F, symBinAddr: 0x200C2, symSize: 0xE }
+  - { offset: 0x7F574, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMoxoEnabled:]', symObjAddr: 0x1776D, symBinAddr: 0x200D0, symSize: 0xC }
+  - { offset: 0x7F5B2, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig moxoDomain]', symObjAddr: 0x17779, symBinAddr: 0x200DC, symSize: 0x14 }
+  - { offset: 0x7F5EA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMoxoDomain:]', symObjAddr: 0x1778D, symBinAddr: 0x200F0, symSize: 0xF }
+  - { offset: 0x7F62A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig copyPasteBlockEnabled]', symObjAddr: 0x1779C, symBinAddr: 0x200FF, symSize: 0xE }
+  - { offset: 0x7F660, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setCopyPasteBlockEnabled:]', symObjAddr: 0x177AA, symBinAddr: 0x2010D, symSize: 0xC }
+  - { offset: 0x7F69E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appMaskingEnabled]', symObjAddr: 0x177B6, symBinAddr: 0x20119, symSize: 0xE }
+  - { offset: 0x7F6D4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppMaskingEnabled:]', symObjAddr: 0x177C4, symBinAddr: 0x20127, symSize: 0xC }
+  - { offset: 0x7F712, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig secureScreenEnabled]', symObjAddr: 0x177D0, symBinAddr: 0x20133, symSize: 0xE }
+  - { offset: 0x7F748, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSecureScreenEnabled:]', symObjAddr: 0x177DE, symBinAddr: 0x20141, symSize: 0xC }
+  - { offset: 0x7F786, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig forceLandscapeMatch]', symObjAddr: 0x177EA, symBinAddr: 0x2014D, symSize: 0x14 }
+  - { offset: 0x7F7BE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setForceLandscapeMatch:]', symObjAddr: 0x177FE, symBinAddr: 0x20161, symSize: 0xF }
+  - { offset: 0x7F7FE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig showShareButton]', symObjAddr: 0x1780D, symBinAddr: 0x20170, symSize: 0xE }
+  - { offset: 0x7F834, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setShowShareButton:]', symObjAddr: 0x1781B, symBinAddr: 0x2017E, symSize: 0xC }
+  - { offset: 0x7F872, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig enableChromecast]', symObjAddr: 0x17827, symBinAddr: 0x2018A, symSize: 0xE }
+  - { offset: 0x7F8A8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setEnableChromecast:]', symObjAddr: 0x17835, symBinAddr: 0x20198, symSize: 0xC }
+  - { offset: 0x7F8E6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig postLoadJavascript]', symObjAddr: 0x17841, symBinAddr: 0x201A4, symSize: 0x14 }
+  - { offset: 0x7F91E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setPostLoadJavascript:]', symObjAddr: 0x17855, symBinAddr: 0x201B8, symSize: 0xF }
+  - { offset: 0x7F95E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig widgetConfig]', symObjAddr: 0x17864, symBinAddr: 0x201C7, symSize: 0x14 }
+  - { offset: 0x7F996, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setWidgetConfig:]', symObjAddr: 0x17878, symBinAddr: 0x201DB, symSize: 0xF }
+  - { offset: 0x7F9D6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig isSimulator]', symObjAddr: 0x17887, symBinAddr: 0x201EA, symSize: 0xE }
+  - { offset: 0x7FA0C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIsSimulator:]', symObjAddr: 0x17895, symBinAddr: 0x201F8, symSize: 0xC }
+  - { offset: 0x7FA4A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig isSimulating]', symObjAddr: 0x178A1, symBinAddr: 0x20204, symSize: 0xE }
+  - { offset: 0x7FA80, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIsSimulating:]', symObjAddr: 0x178AF, symBinAddr: 0x20212, symSize: 0xC }
+  - { offset: 0x7FABE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig appIcon]', symObjAddr: 0x178BB, symBinAddr: 0x2021E, symSize: 0x14 }
+  - { offset: 0x7FAF6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setAppIcon:]', symObjAddr: 0x178CF, symBinAddr: 0x20232, symSize: 0xF }
+  - { offset: 0x7FB36, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig sidebarIcon]', symObjAddr: 0x178DE, symBinAddr: 0x20241, symSize: 0x14 }
+  - { offset: 0x7FB6E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setSidebarIcon:]', symObjAddr: 0x178F2, symBinAddr: 0x20255, symSize: 0xF }
+  - { offset: 0x7FBAE, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig navigationTitleIcon]', symObjAddr: 0x17901, symBinAddr: 0x20264, symSize: 0x14 }
+  - { offset: 0x7FBE6, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNavigationTitleIcon:]', symObjAddr: 0x17915, symBinAddr: 0x20278, symSize: 0xF }
+  - { offset: 0x7FC26, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig webviewPools]', symObjAddr: 0x17924, symBinAddr: 0x20287, symSize: 0x14 }
+  - { offset: 0x7FC5E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setWebviewPools:]', symObjAddr: 0x17938, symBinAddr: 0x2029B, symSize: 0xF }
+  - { offset: 0x7FC9E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig json]', symObjAddr: 0x17947, symBinAddr: 0x202AA, symSize: 0x14 }
+  - { offset: 0x7FCD5, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setJson:]', symObjAddr: 0x1795B, symBinAddr: 0x202BE, symSize: 0xF }
+  - { offset: 0x7FD14, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig numActiveMenus]', symObjAddr: 0x1796A, symBinAddr: 0x202CD, symSize: 0xD }
+  - { offset: 0x7FD49, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setNumActiveMenus:]', symObjAddr: 0x17977, symBinAddr: 0x202DA, symSize: 0xD }
+  - { offset: 0x7FD86, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig isLicensed]', symObjAddr: 0x17984, symBinAddr: 0x202E7, symSize: 0xE }
+  - { offset: 0x7FDBB, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIsLicensed:]', symObjAddr: 0x17992, symBinAddr: 0x202F5, symSize: 0xC }
+  - { offset: 0x7FDF8, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig isLicensedForPush]', symObjAddr: 0x1799E, symBinAddr: 0x20301, symSize: 0xE }
+  - { offset: 0x7FE2D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIsLicensedForPush:]', symObjAddr: 0x179AC, symBinAddr: 0x2030F, symSize: 0xC }
+  - { offset: 0x7FE6A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig isPublished]', symObjAddr: 0x179B8, symBinAddr: 0x2031B, symSize: 0xE }
+  - { offset: 0x7FE9F, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIsPublished:]', symObjAddr: 0x179C6, symBinAddr: 0x20329, symSize: 0xC }
+  - { offset: 0x7FEDC, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig isFirstTimeInitialURLAccess]', symObjAddr: 0x179D2, symBinAddr: 0x20335, symSize: 0xE }
+  - { offset: 0x7FF11, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setIsFirstTimeInitialURLAccess:]', symObjAddr: 0x179E0, symBinAddr: 0x20343, symSize: 0xC }
+  - { offset: 0x7FF4E, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig lastLicenseCheck]', symObjAddr: 0x179EC, symBinAddr: 0x2034F, symSize: 0x14 }
+  - { offset: 0x7FF85, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setLastLicenseCheck:]', symObjAddr: 0x17A00, symBinAddr: 0x20363, symSize: 0xF }
+  - { offset: 0x7FFC4, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig receiptURL]', symObjAddr: 0x17A0F, symBinAddr: 0x20372, symSize: 0x14 }
+  - { offset: 0x7FFFB, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setReceiptURL:]', symObjAddr: 0x17A23, symBinAddr: 0x20386, symSize: 0xF }
+  - { offset: 0x8003A, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig unlicensedUrl]', symObjAddr: 0x17A32, symBinAddr: 0x20395, symSize: 0x14 }
+  - { offset: 0x80071, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setUnlicensedUrl:]', symObjAddr: 0x17A46, symBinAddr: 0x203A9, symSize: 0xF }
+  - { offset: 0x800B0, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig redirectsBackup]', symObjAddr: 0x17A55, symBinAddr: 0x203B8, symSize: 0x14 }
+  - { offset: 0x800E7, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setRedirectsBackup:]', symObjAddr: 0x17A69, symBinAddr: 0x203CC, symSize: 0xF }
+  - { offset: 0x80126, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig regexRulesBackup]', symObjAddr: 0x17A78, symBinAddr: 0x203DB, symSize: 0x14 }
+  - { offset: 0x8015D, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setRegexRulesBackup:]', symObjAddr: 0x17A8C, symBinAddr: 0x203EF, symSize: 0xF }
+  - { offset: 0x8019C, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig menusBackup]', symObjAddr: 0x17A9B, symBinAddr: 0x203FE, symSize: 0x14 }
+  - { offset: 0x801D3, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setMenusBackup:]', symObjAddr: 0x17AAF, symBinAddr: 0x20412, symSize: 0xF }
+  - { offset: 0x80212, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig tabMenusBackup]', symObjAddr: 0x17ABE, symBinAddr: 0x20421, symSize: 0x14 }
+  - { offset: 0x80249, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setTabMenusBackup:]', symObjAddr: 0x17AD2, symBinAddr: 0x20435, symSize: 0xF }
+  - { offset: 0x80288, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig oneSignalEnabledBackup]', symObjAddr: 0x17AE1, symBinAddr: 0x20444, symSize: 0xE }
+  - { offset: 0x802BD, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setOneSignalEnabledBackup:]', symObjAddr: 0x17AEF, symBinAddr: 0x20452, symSize: 0xC }
+  - { offset: 0x802FA, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig wkWebView]', symObjAddr: 0x17AFB, symBinAddr: 0x2045E, symSize: 0x14 }
+  - { offset: 0x80331, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig setWkWebView:]', symObjAddr: 0x17B0F, symBinAddr: 0x20472, symSize: 0xF }
+  - { offset: 0x80370, size: 0x8, addend: 0x0, symName: '-[GoNativeAppConfig .cxx_destruct]', symObjAddr: 0x17B1E, symBinAddr: 0x20481, symSize: 0x862 }
+  - { offset: 0x803A3, size: 0x8, addend: 0x0, symName: '-[RegexEnabled regex]', symObjAddr: 0x18380, symBinAddr: 0x20CE3, symSize: 0x14 }
+  - { offset: 0x803DA, size: 0x8, addend: 0x0, symName: '-[RegexEnabled setRegex:]', symObjAddr: 0x18394, symBinAddr: 0x20CF7, symSize: 0xF }
+  - { offset: 0x80419, size: 0x8, addend: 0x0, symName: '-[RegexEnabled enabled]', symObjAddr: 0x183A3, symBinAddr: 0x20D06, symSize: 0xB }
+  - { offset: 0x8044E, size: 0x8, addend: 0x0, symName: '-[RegexEnabled setEnabled:]', symObjAddr: 0x183AE, symBinAddr: 0x20D11, symSize: 0x9 }
+  - { offset: 0x8048B, size: 0x8, addend: 0x0, symName: '-[RegexEnabled .cxx_destruct]', symObjAddr: 0x183B7, symBinAddr: 0x20D1A, symSize: 0x10 }
+  - { offset: 0x804BF, size: 0x8, addend: 0x0, symName: '-[ActionSelection regex]', symObjAddr: 0x183C7, symBinAddr: 0x20D2A, symSize: 0x14 }
+  - { offset: 0x804F6, size: 0x8, addend: 0x0, symName: '-[ActionSelection setRegex:]', symObjAddr: 0x183DB, symBinAddr: 0x20D3E, symSize: 0xF }
+  - { offset: 0x80535, size: 0x8, addend: 0x0, symName: '-[ActionSelection identifier]', symObjAddr: 0x183EA, symBinAddr: 0x20D4D, symSize: 0x14 }
+  - { offset: 0x8056C, size: 0x8, addend: 0x0, symName: '-[ActionSelection setIdentifier:]', symObjAddr: 0x183FE, symBinAddr: 0x20D61, symSize: 0xF }
+  - { offset: 0x805AB, size: 0x8, addend: 0x0, symName: '-[ActionSelection .cxx_destruct]', symObjAddr: 0x1840D, symBinAddr: 0x20D70, symSize: 0x28 }
+  - { offset: 0x80DA5, size: 0x8, addend: 0x0, symName: '-[NSURL(GNUtilities) URLByAppendingQueryParams:]', symObjAddr: 0x0, symBinAddr: 0x20D98, symSize: 0x140 }
+  - { offset: 0x80DB3, size: 0x8, addend: 0x0, symName: '-[NSURL(GNUtilities) URLByAppendingQueryParams:]', symObjAddr: 0x0, symBinAddr: 0x20D98, symSize: 0x140 }
+  - { offset: 0x80F05, size: 0x8, addend: 0x0, symName: '___48-[NSURL(GNUtilities) URLByAppendingQueryParams:]_block_invoke', symObjAddr: 0x140, symBinAddr: 0x20ED8, symSize: 0x5A }
+  - { offset: 0x810E9, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerC9getStatus4keysSDyS2SGSaySSGSg_tFZ', symObjAddr: 0x0, symBinAddr: 0x20F40, symSize: 0x10 }
+  - { offset: 0x81283, size: 0x8, addend: 0x0, symName: '_$sSo22UNNotificationSettingsCIegg_ABIeyBy_TR', symObjAddr: 0x160, symBinAddr: 0x210A0, symSize: 0x50 }
+  - { offset: 0x812C7, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV7_delete2atys10_HashTableV6BucketV_tFSS_SSTg5', symObjAddr: 0x260, symBinAddr: 0x211A0, symSize: 0x210 }
+  - { offset: 0x8136A, size: 0x8, addend: 0x0, symName: '_$ss17_NativeDictionaryV4copyyyFSS_SSTg5', symObjAddr: 0x470, symBinAddr: 0x213B0, symSize: 0x220 }
+  - { offset: 0x8141B, size: 0x8, addend: 0x0, symName: '_$ss15ContiguousArrayV16_createNewBuffer14bufferIsUnique15minimumCapacity13growForAppendySb_SiSbtFSS_Tg5', symObjAddr: 0x690, symBinAddr: 0x215D0, symSize: 0x20 }
+  - { offset: 0x81480, size: 0x8, addend: 0x0, symName: '_$ss22_ContiguousArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFSS_Tg5', symObjAddr: 0x6B0, symBinAddr: 0x215F0, symSize: 0x110 }
+  - { offset: 0x81791, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerCMa', symObjAddr: 0x1330, symBinAddr: 0x22270, symSize: 0x20 }
+  - { offset: 0x817A5, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledName, symObjAddr: 0x1350, symBinAddr: 0x22290, symSize: 0x40 }
+  - { offset: 0x817B9, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerC012notificationE0SSyFZySo22UNNotificationSettingsCcfU_TA', symObjAddr: 0x13E0, symBinAddr: 0x22320, symSize: 0x20 }
+  - { offset: 0x817CD, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x1400, symBinAddr: 0x22340, symSize: 0x20 }
+  - { offset: 0x817E1, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x1420, symBinAddr: 0x22360, symSize: 0xE }
+  - { offset: 0x81851, size: 0x8, addend: 0x0, symName: '_$sSD17dictionaryLiteralSDyxq_Gx_q_td_tcfCSS_SSTgm5Tf4g_n', symObjAddr: 0x7C0, symBinAddr: 0x21700, symSize: 0xF0 }
+  - { offset: 0x819C1, size: 0x8, addend: 0x0, symName: '_$sSTsE6filterySay7ElementQzGSbACKXEKFSD4KeysVyS2S_G_Tg585$s12GoNativeCore23MedianPermissionHandlerC9getStatus4keysSDyS2SGSaySSGSg_tFZSbSSXEfU_SaySSGTf1cn_nTf4ng_n', symObjAddr: 0x8B0, symBinAddr: 0x217F0, symSize: 0x350 }
+  - { offset: 0x81DB1, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerC9getStatus4keysSDyS2SGSaySSGSg_tFZ', symObjAddr: 0x0, symBinAddr: 0x20F40, symSize: 0x10 }
+  - { offset: 0x81E11, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerC9getStatus4keysSDyS2SGSaySSGSg_tFZTo', symObjAddr: 0x10, symBinAddr: 0x20F50, symSize: 0x70 }
+  - { offset: 0x81E85, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerC012notificationE0SSyFZySo22UNNotificationSettingsCcfU_', symObjAddr: 0x80, symBinAddr: 0x20FC0, symSize: 0xE0 }
+  - { offset: 0x81F1E, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerCACycfC', symObjAddr: 0x1B0, symBinAddr: 0x210F0, symSize: 0x20 }
+  - { offset: 0x81F32, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerCACycfc', symObjAddr: 0x1D0, symBinAddr: 0x21110, symSize: 0x30 }
+  - { offset: 0x81F6A, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerCACycfcTo', symObjAddr: 0x200, symBinAddr: 0x21140, symSize: 0x30 }
+  - { offset: 0x81F9F, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerCfD', symObjAddr: 0x230, symBinAddr: 0x21170, symSize: 0x30 }
+  - { offset: 0x821B5, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore23MedianPermissionHandlerC9getStatus4keysSDyS2SGSaySSGSg_tFZTf4nd_n', symObjAddr: 0xC00, symBinAddr: 0x21B40, symSize: 0x730 }
+  - { offset: 0x82850, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC6sharedACvpZ', symObjAddr: 0x2B38, symBinAddr: 0x45468, symSize: 0x0 }
+  - { offset: 0x82ADF, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC6shared_WZ', symObjAddr: 0x0, symBinAddr: 0x22370, symSize: 0x30 }
+  - { offset: 0x82B41, size: 0x8, addend: 0x0, symName: '_$sIeg_IeyB_TR', symObjAddr: 0x720, symBinAddr: 0x22A90, symSize: 0x30 }
+  - { offset: 0x82B64, size: 0x8, addend: 0x0, symName: '_$sSbIegy_SbIeyBy_TR', symObjAddr: 0x1260, symBinAddr: 0x235D0, symSize: 0x40 }
+  - { offset: 0x82B7C, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerCfETo', symObjAddr: 0x1DE0, symBinAddr: 0x24150, symSize: 0x50 }
+  - { offset: 0x82BB6, size: 0x8, addend: 0x0, symName: '_$ss29getContiguousArrayStorageType3fors01_bcD0CyxGmxm_tlFSo18NSLayoutConstraintC_Tgm5', symObjAddr: 0x1E30, symBinAddr: 0x241A0, symSize: 0x60 }
+  - { offset: 0x82BEE, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFSS_Tg5', symObjAddr: 0x1E90, symBinAddr: 0x24200, symSize: 0x60 }
+  - { offset: 0x82C26, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4findys10_HashTableV6BucketV6bucket_Sb5foundtxSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0x1EF0, symBinAddr: 0x24260, symSize: 0x30 }
+  - { offset: 0x82C53, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOh', symObjAddr: 0x1F20, symBinAddr: 0x24290, symSize: 0x30 }
+  - { offset: 0x82C67, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x1FE0, symBinAddr: 0x24310, symSize: 0x20 }
+  - { offset: 0x82C7B, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x2000, symBinAddr: 0x24330, symSize: 0x10 }
+  - { offset: 0x82C8F, size: 0x8, addend: 0x0, symName: '_$sSay8Dispatch0A13WorkItemFlagsVGMa', symObjAddr: 0x2040, symBinAddr: 0x24370, symSize: 0x50 }
+  - { offset: 0x82CA3, size: 0x8, addend: 0x0, symName: '_$sypWOc', symObjAddr: 0x2090, symBinAddr: 0x243C0, symSize: 0x30 }
+  - { offset: 0x82CB7, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerCMa', symObjAddr: 0x2100, symBinAddr: 0x24420, symSize: 0x20 }
+  - { offset: 0x82CCB, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC05closeE0yyFySbcfU0_TA', symObjAddr: 0x2180, symBinAddr: 0x244A0, symSize: 0x20 }
+  - { offset: 0x82CDF, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC05closeE0yyFyycfU1_TA', symObjAddr: 0x21D0, symBinAddr: 0x244F0, symSize: 0x20 }
+  - { offset: 0x82D11, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC15handleAutoCloseyyFyyScMYccfU_TA', symObjAddr: 0x21F0, symBinAddr: 0x24510, symSize: 0x20 }
+  - { offset: 0x82D64, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFSS_Tg5', symObjAddr: 0x2210, symBinAddr: 0x24530, symSize: 0xE0 }
+  - { offset: 0x82DD7, size: 0x8, addend: 0x0, symName: '_$ss22__RawDictionaryStorageC4find_9hashValues10_HashTableV6BucketV6bucket_Sb5foundtx_SitSHRzlFs11AnyHashableV_Tg5', symObjAddr: 0x22F0, symBinAddr: 0x24610, symSize: 0xC0 }
+  - { offset: 0x82E04, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC04showE0yySo6UIViewCFyycfU_TA', symObjAddr: 0x2810, symBinAddr: 0x24B30, symSize: 0x20 }
+  - { offset: 0x82E36, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC04showE0yySo6UIViewCFyycfU0_TA', symObjAddr: 0x2830, symBinAddr: 0x24B50, symSize: 0x20 }
+  - { offset: 0x82E68, size: 0x8, addend: 0x0, symName: '_$s10Foundation3URLVSgWOb', symObjAddr: 0x2850, symBinAddr: 0x24B70, symSize: 0x40 }
+  - { offset: 0x82E7C, size: 0x8, addend: 0x0, symName: '_$s10Foundation3URLVSgWOc', symObjAddr: 0x28C0, symBinAddr: 0x24BE0, symSize: 0x40 }
+  - { offset: 0x82E90, size: 0x8, addend: 0x0, symName: '_$ss11AnyHashableVWOc', symObjAddr: 0x2900, symBinAddr: 0x24C20, symSize: 0x30 }
+  - { offset: 0x82EBD, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerCACycfC', symObjAddr: 0x30, symBinAddr: 0x223A0, symSize: 0x20 }
+  - { offset: 0x82EE7, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC6sharedACvgZ', symObjAddr: 0x50, symBinAddr: 0x223C0, symSize: 0x40 }
+  - { offset: 0x82F2D, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC6sharedACvgZTo', symObjAddr: 0x90, symBinAddr: 0x22400, symSize: 0x30 }
+  - { offset: 0x83278, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC04showE0yySo6UIViewCF', symObjAddr: 0xC0, symBinAddr: 0x22430, symSize: 0x660 }
+  - { offset: 0x8356D, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC15handleAutoCloseyyF', symObjAddr: 0x750, symBinAddr: 0x22AC0, symSize: 0x4B0 }
+  - { offset: 0x836D0, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC05closeE0yyF', symObjAddr: 0xC00, symBinAddr: 0x22F70, symSize: 0x5F0 }
+  - { offset: 0x838AA, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC05closeE0yyFySbcfU0_', symObjAddr: 0x11F0, symBinAddr: 0x23560, symSize: 0x70 }
+  - { offset: 0x8397F, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC05closeE0yyFTo', symObjAddr: 0x12A0, symBinAddr: 0x23610, symSize: 0x30 }
+  - { offset: 0x839CC, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC020shouldDisplayAppOpenE0yySo6UIViewCF', symObjAddr: 0x12D0, symBinAddr: 0x23640, symSize: 0x5F0 }
+  - { offset: 0x83BF6, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC020shouldDisplayAppOpenE0yySo6UIViewCFTo', symObjAddr: 0x18C0, symBinAddr: 0x23C30, symSize: 0x50 }
+  - { offset: 0x83C1E, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC021shouldDisplayJsBridgeE0yySo6UIViewCF', symObjAddr: 0x1910, symBinAddr: 0x23C80, symSize: 0x350 }
+  - { offset: 0x83D29, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC021shouldDisplayJsBridgeE0yySo6UIViewCFTo', symObjAddr: 0x1C60, symBinAddr: 0x23FD0, symSize: 0x50 }
+  - { offset: 0x83D3D, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerCACycfc', symObjAddr: 0x1CB0, symBinAddr: 0x24020, symSize: 0x80 }
+  - { offset: 0x83D70, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerCACycfcTo', symObjAddr: 0x1D30, symBinAddr: 0x240A0, symSize: 0x80 }
+  - { offset: 0x83DA5, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerCfD', symObjAddr: 0x1DB0, symBinAddr: 0x24120, symSize: 0x30 }
+  - { offset: 0x83E88, size: 0x8, addend: 0x0, symName: '_$s12GoNativeCore19MedianWidgetManagerC6bundleSo8NSBundleCSgvgTf4d_n', symObjAddr: 0x23B0, symBinAddr: 0x246D0, symSize: 0x430 }
+...
